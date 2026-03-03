@@ -1,0 +1,1004 @@
+name,online_order,table_booking,votes,location,restaurant_type,cost_for_two,cuisines_count,service_type,rating_status,rating_numeric,price_category,rating_category,cuisine_category,popularity_level
+KFC,0,1,2005,Indiranagar,Bakery,600.0,4,Delivery,Rated,3.8,Mid,Medium,Multi-Cuisine,High
+Resto_511,0,0,1731,MG Road,Bar,1500.0,2,Buffet,Rated,3.4,Premium,Medium,Single/Double,Medium
+Empire Restaurant,1,0,1177,,Bakery,2000.0,5,Delivery,Rated,4.7,Premium,High,Multi-Cuisine,Medium
+Pizza Hut,1,1,2101,Jayanagar,Casual Dining,200.0,2,Drinks & nightlife,Rated,3.2,Budget,Medium,Single/Double,High
+Resto_759,1,1,665,Koramangala,Bakery,1200.0,2,Delivery,Rated,4.7,Premium,High,Single/Double,Low
+Resto_109,0,0,2552,Indiranagar,Cafe,1200.0,1,Dine-out,Rated,2.8,Premium,Low,Single/Double,High
+Pizza Hut,0,0,164,HSR Layout,Bar,3000.0,5,Buffet,Rated,3.2,Luxury,Medium,Multi-Cuisine,Low
+Resto_758,1,1,637,Jayanagar,Fine Dining,1000.0,4,Cafes,Rated,2.4,Mid,Low,Multi-Cuisine,Low
+Pizza Hut,0,0,1760,Jayanagar,Bakery,600.0,5,Drinks & nightlife,NEW,,Mid,,Multi-Cuisine,Medium
+Empire Restaurant,0,1,2686,Marathahalli,Bakery,3000.0,4,Delivery,Rated,,Luxury,,Multi-Cuisine,High
+Resto_642,0,1,298,Marathahalli,Bar,1200.0,3,Dine-out,Rated,,Premium,,Multi-Cuisine,Low
+Burger King,1,0,1871,Whitefield,Casual Dining,1000.0,2,Cafes,Rated,4.3,Mid,High,Single/Double,High
+Burger King,0,1,1768,Koramangala,Bar,1200.0,3,Cafes,Rated,3.2,Premium,Medium,Multi-Cuisine,Medium
+Nandhana Palace,0,0,1850,HSR Layout,Fine Dining,2500.0,3,Pubs and bars,Rated,2.2,Luxury,Low,Multi-Cuisine,Medium
+Resto_649,1,0,2263,Marathahalli,Casual Dining,1500.0,4,Delivery,Rated,4.1,Premium,High,Multi-Cuisine,High
+Resto_737,1,1,2615,Koramangala,Bar,1500.0,5,Drinks & nightlife,Rated,3.3,Premium,Medium,Multi-Cuisine,High
+Resto_150,1,0,2285,HSR Layout,Bakery,1200.0,3,Drinks & nightlife,Rated,4.2,Premium,High,Multi-Cuisine,High
+KFC,0,1,2776,Jayanagar,Fine Dining,1000.0,1,Pubs and bars,Rated,3.8,Mid,Medium,Single/Double,High
+Burger King,0,1,2199,Indiranagar,Casual Dining,3000.0,2,Cafes,Rated,3.0,Luxury,Low,Single/Double,High
+KFC,1,0,980,Marathahalli,Bakery,2000.0,1,Drinks & nightlife,Rated,2.2,Premium,Low,Single/Double,Medium
+Nandhana Palace,1,0,1852,,Bar,2000.0,4,Pubs and bars,Rated,2.9,Premium,Low,Multi-Cuisine,Medium
+Resto_870,0,0,257,Whitefield,Fine Dining,1200.0,3,Buffet,Rated,3.8,Premium,Medium,Multi-Cuisine,Low
+KFC,1,0,968,Jayanagar,Casual Dining,800.0,5,Delivery,Rated,3.0,Mid,Low,Multi-Cuisine,Medium
+Burger King,0,1,1147,Whitefield,Quick Service Restaurant,200.0,5,Buffet,Rated,4.5,Budget,High,Multi-Cuisine,Medium
+Burger King,0,1,29,Indiranagar,Pub,800.0,1,Drinks & nightlife,Rated,,Mid,,Single/Double,Low
+Resto_372,1,0,2878,HSR Layout,Bar,1000.0,2,Delivery,Rated,4.2,Mid,High,Single/Double,High
+Burger King,1,0,26,Jayanagar,Fine Dining,1200.0,4,Drinks & nightlife,Rated,4.3,Premium,High,Multi-Cuisine,Low
+Resto_366,0,1,2329,Koramangala,Quick Service Restaurant,2000.0,2,Drinks & nightlife,Rated,2.1,Premium,Low,Single/Double,High
+McDonald's,1,0,2013,Indiranagar,Cafe,800.0,1,Dine-out,Rated,2.2,Mid,Low,Single/Double,High
+Burger King,0,1,1243,JP Nagar,Cafe,2000.0,3,Delivery,Rated,3.4,Premium,Medium,Multi-Cuisine,Medium
+Burger King,0,1,2566,Jayanagar,Cafe,1200.0,5,Buffet,Rated,2.8,Premium,Low,Multi-Cuisine,High
+Resto_722,0,1,1329,HSR Layout,Casual Dining,1200.0,5,Drinks & nightlife,Rated,2.1,Premium,Low,Multi-Cuisine,Medium
+Leon Grill,0,0,2642,Marathahalli,Bakery,1200.0,4,Delivery,Rated,2.2,Premium,Low,Multi-Cuisine,High
+Nandhana Palace,1,1,737,Koramangala,Pub,3000.0,4,Buffet,Rated,3.7,Luxury,Medium,Multi-Cuisine,Low
+KFC,0,0,304,Whitefield,Quick Service Restaurant,1000.0,4,Delivery,Rated,3.8,Mid,Medium,Multi-Cuisine,Low
+Nandhana Palace,1,1,221,Whitefield,Pub,2500.0,1,Dine-out,Rated,3.8,Luxury,Medium,Single/Double,Low
+Leon Grill,1,1,886,Marathahalli,Bar,800.0,4,Buffet,Rated,3.5,Mid,Medium,Multi-Cuisine,Low
+Resto_417,1,1,557,Koramangala,Bakery,3000.0,2,Buffet,Rated,4.3,Luxury,High,Single/Double,Low
+Leon Grill,1,1,310,Marathahalli,Quick Service Restaurant,400.0,4,Cafes,Rated,3.4,Budget,Medium,Multi-Cuisine,Low
+Resto_875,0,1,2812,MG Road,Cafe,200.0,1,Drinks & nightlife,Rated,4.7,Budget,High,Single/Double,High
+Resto_715,0,0,2678,MG Road,Bakery,1000.0,1,Buffet,Rated,,Mid,,Single/Double,High
+Resto_175,0,0,489,Koramangala,Cafe,1500.0,2,Drinks & nightlife,Rated,3.7,Premium,Medium,Single/Double,Low
+KFC,0,0,1663,MG Road,Bakery,1000.0,5,Dine-out,Rated,4.1,Mid,High,Multi-Cuisine,Medium
+Burger King,0,1,260,Jayanagar,Bakery,2500.0,1,Delivery,NEW,,Luxury,,Single/Double,Low
+Resto_566,0,1,48,Indiranagar,Bakery,200.0,4,Dine-out,Rated,2.4,Budget,Low,Multi-Cuisine,Low
+Resto_865,1,0,245,Koramangala,Casual Dining,1200.0,5,Dine-out,Rated,,Premium,,Multi-Cuisine,Low
+Burger King,1,0,2579,Indiranagar,Bar,600.0,3,Buffet,NEW,,Mid,,Multi-Cuisine,High
+Nandhana Palace,1,1,847,Marathahalli,Quick Service Restaurant,400.0,4,Drinks & nightlife,Rated,3.0,Budget,Low,Multi-Cuisine,Low
+Resto_580,1,1,1266,HSR Layout,Pub,1000.0,2,Delivery,Rated,2.0,Mid,Low,Single/Double,Medium
+Nandhana Palace,0,0,807,Koramangala,Bar,400.0,4,Buffet,Rated,2.9,Budget,Low,Multi-Cuisine,Low
+Pizza Hut,0,1,2922,HSR Layout,Cafe,1000.0,5,Buffet,Rated,4.1,Mid,High,Multi-Cuisine,High
+Onesta,0,0,907,MG Road,Fine Dining,2000.0,2,Pubs and bars,Rated,2.3,Premium,Low,Single/Double,Low
+Leon Grill,1,0,2876,MG Road,Quick Service Restaurant,400.0,3,Dine-out,Rated,3.6,Budget,Medium,Multi-Cuisine,High
+Resto_651,1,0,1432,HSR Layout,Quick Service Restaurant,2000.0,2,Drinks & nightlife,Rated,2.1,Premium,Low,Single/Double,Medium
+Nandhana Palace,1,1,50,HSR Layout,Casual Dining,200.0,4,Drinks & nightlife,Rated,,Budget,,Multi-Cuisine,Low
+Resto_944,1,1,402,Marathahalli,Bar,1200.0,5,Drinks & nightlife,Rated,3.4,Premium,Medium,Multi-Cuisine,Low
+Resto_531,1,1,417,Jayanagar,Bakery,2000.0,4,Buffet,Rated,4.5,Premium,High,Multi-Cuisine,Low
+Resto_329,0,0,1116,Jayanagar,Cafe,800.0,3,Dine-out,Rated,3.9,Mid,Medium,Multi-Cuisine,Medium
+Onesta,0,0,1630,Jayanagar,Bar,2000.0,1,Dine-out,Rated,4.2,Premium,High,Single/Double,Medium
+Resto_191,1,1,318,HSR Layout,Quick Service Restaurant,2000.0,3,Pubs and bars,Rated,2.4,Premium,Low,Multi-Cuisine,Low
+Pizza Hut,1,0,203,Jayanagar,Bar,1000.0,5,Pubs and bars,Rated,,Mid,,Multi-Cuisine,Low
+McDonald's,0,1,1811,HSR Layout,Quick Service Restaurant,600.0,2,Drinks & nightlife,Rated,3.8,Mid,Medium,Single/Double,Medium
+Onesta,0,0,1305,Indiranagar,Pub,400.0,4,Buffet,Rated,4.2,Budget,High,Multi-Cuisine,Medium
+Resto_470,1,1,933,Whitefield,Cafe,3000.0,1,Cafes,Rated,3.7,Luxury,Medium,Single/Double,Low
+Burger King,1,1,1890,Indiranagar,Fine Dining,2500.0,2,Cafes,Rated,4.6,Luxury,High,Single/Double,High
+McDonald's,1,0,89,MG Road,Casual Dining,1200.0,4,Dine-out,Rated,,Premium,,Multi-Cuisine,Low
+Pizza Hut,0,0,373,MG Road,Cafe,2000.0,3,Drinks & nightlife,Rated,3.9,Premium,Medium,Multi-Cuisine,Low
+Resto_732,0,0,1075,Indiranagar,Fine Dining,1200.0,2,Dine-out,Rated,2.3,Premium,Low,Single/Double,Medium
+Resto_351,1,0,1804,Indiranagar,Bakery,600.0,2,Buffet,Rated,2.8,Mid,Low,Single/Double,Medium
+Empire Restaurant,1,1,889,Koramangala,Cafe,1200.0,5,Cafes,Rated,2.7,Premium,Low,Multi-Cuisine,Low
+Resto_549,0,1,1492,MG Road,Cafe,600.0,5,Drinks & nightlife,Rated,3.1,Mid,Medium,Multi-Cuisine,Medium
+Resto_308,1,1,2888,Jayanagar,Bakery,1200.0,2,Dine-out,Rated,2.9,Premium,Low,Single/Double,High
+Empire Restaurant,1,0,133,Whitefield,Bakery,400.0,3,Buffet,Rated,3.0,Budget,Low,Multi-Cuisine,Low
+Onesta,0,1,317,Koramangala,Bar,3000.0,4,Delivery,Rated,3.9,Luxury,Medium,Multi-Cuisine,Low
+Nandhana Palace,0,1,370,Jayanagar,Fine Dining,1200.0,1,Delivery,Rated,,Premium,,Single/Double,Low
+Empire Restaurant,0,1,2226,Marathahalli,Fine Dining,800.0,2,Cafes,Rated,3.6,Mid,Medium,Single/Double,High
+Resto_284,1,0,137,HSR Layout,Bakery,800.0,1,Dine-out,Rated,3.3,Mid,Medium,Single/Double,Low
+Leon Grill,1,0,2731,Koramangala,Bar,2000.0,4,Pubs and bars,Rated,3.3,Premium,Medium,Multi-Cuisine,High
+Resto_625,1,1,2700,Jayanagar,Quick Service Restaurant,800.0,4,Pubs and bars,Rated,4.5,Mid,High,Multi-Cuisine,High
+Resto_856,1,1,1728,JP Nagar,Fine Dining,1200.0,4,Pubs and bars,Rated,4.8,Premium,High,Multi-Cuisine,Medium
+Resto_166,0,1,545,Jayanagar,Casual Dining,800.0,5,Buffet,Rated,4.4,Mid,High,Multi-Cuisine,Low
+Resto_579,0,0,2648,MG Road,Cafe,1200.0,3,Dine-out,Rated,4.3,Premium,High,Multi-Cuisine,High
+Resto_411,1,0,369,MG Road,Bar,3000.0,2,Cafes,Rated,3.9,Luxury,Medium,Single/Double,Low
+McDonald's,1,0,1852,Marathahalli,Bakery,1500.0,4,Dine-out,Rated,3.2,Premium,Medium,Multi-Cuisine,Medium
+KFC,1,0,923,HSR Layout,Fine Dining,800.0,2,Dine-out,Rated,4.0,Mid,Medium,Single/Double,Low
+Resto_144,0,1,1577,Koramangala,Quick Service Restaurant,2500.0,4,Dine-out,Rated,4.3,Luxury,High,Multi-Cuisine,Medium
+Onesta,1,0,1682,MG Road,Cafe,2500.0,1,Dine-out,Rated,2.5,Luxury,Low,Single/Double,Medium
+Pizza Hut,0,1,928,JP Nagar,Fine Dining,2000.0,1,Delivery,Rated,3.2,Premium,Medium,Single/Double,Low
+Nandhana Palace,0,1,867,HSR Layout,Bar,2000.0,4,Cafes,Rated,4.5,Premium,High,Multi-Cuisine,Low
+Pizza Hut,1,0,690,Koramangala,Quick Service Restaurant,1000.0,2,Cafes,Rated,4.8,Mid,High,Single/Double,Low
+Pizza Hut,0,1,1325,Marathahalli,Quick Service Restaurant,2000.0,5,Cafes,Rated,3.6,Premium,Medium,Multi-Cuisine,Medium
+Resto_70,0,0,1942,Indiranagar,Casual Dining,1500.0,1,Buffet,Rated,4.0,Premium,Medium,Single/Double,High
+KFC,1,1,2507,Marathahalli,Bar,600.0,4,Pubs and bars,Rated,4.8,Mid,High,Multi-Cuisine,High
+Resto_206,1,1,1033,Whitefield,Fine Dining,2000.0,3,Pubs and bars,Rated,2.0,Premium,Low,Multi-Cuisine,Medium
+KFC,1,0,534,Marathahalli,Quick Service Restaurant,400.0,5,Drinks & nightlife,Rated,2.7,Budget,Low,Multi-Cuisine,Low
+Nandhana Palace,0,1,29,MG Road,Fine Dining,600.0,5,Dine-out,Rated,4.6,Mid,High,Multi-Cuisine,Low
+Resto_33,0,0,1033,Indiranagar,Bakery,200.0,1,Pubs and bars,Rated,4.4,Budget,High,Single/Double,Medium
+Leon Grill,0,0,1262,Marathahalli,Quick Service Restaurant,600.0,3,Delivery,Rated,2.3,Mid,Low,Multi-Cuisine,Medium
+Pizza Hut,1,1,890,Whitefield,Fine Dining,200.0,5,Drinks & nightlife,Rated,3.6,Budget,Medium,Multi-Cuisine,Low
+Burger King,1,0,2011,Jayanagar,Bakery,3000.0,3,Delivery,Rated,4.0,Luxury,Medium,Multi-Cuisine,High
+KFC,1,0,298,Indiranagar,Pub,600.0,3,Pubs and bars,Rated,2.3,Mid,Low,Multi-Cuisine,Low
+Empire Restaurant,0,0,498,Marathahalli,Bakery,200.0,3,Drinks & nightlife,Rated,3.2,Budget,Medium,Multi-Cuisine,Low
+Resto_783,0,0,961,JP Nagar,Pub,800.0,3,Buffet,Rated,3.1,Mid,Medium,Multi-Cuisine,Medium
+Empire Restaurant,1,0,850,Koramangala,Cafe,200.0,2,Drinks & nightlife,Rated,3.6,Budget,Medium,Single/Double,Low
+Resto_66,1,1,60,JP Nagar,Bar,200.0,2,Pubs and bars,Rated,2.1,Budget,Low,Single/Double,Low
+Resto_129,1,1,2030,Koramangala,Quick Service Restaurant,600.0,4,Dine-out,Rated,3.2,Mid,Medium,Multi-Cuisine,High
+Resto_497,1,1,981,Jayanagar,Quick Service Restaurant,2500.0,5,Delivery,Rated,4.7,Luxury,High,Multi-Cuisine,Medium
+McDonald's,0,0,1352,Indiranagar,Casual Dining,400.0,4,Drinks & nightlife,Rated,4.8,Budget,High,Multi-Cuisine,Medium
+Nandhana Palace,0,1,1356,JP Nagar,Quick Service Restaurant,2000.0,2,Pubs and bars,Rated,3.9,Premium,Medium,Single/Double,Medium
+McDonald's,0,1,1321,MG Road,Bar,400.0,2,Dine-out,Rated,,Budget,,Single/Double,Medium
+Pizza Hut,0,1,2995,Jayanagar,Cafe,1500.0,1,Cafes,Rated,3.4,Premium,Medium,Single/Double,High
+Resto_71,0,1,1732,Koramangala,Quick Service Restaurant,800.0,5,Delivery,Rated,4.5,Mid,High,Multi-Cuisine,Medium
+KFC,1,1,2512,JP Nagar,Cafe,400.0,5,Buffet,Rated,2.3,Budget,Low,Multi-Cuisine,High
+Onesta,1,0,917,Koramangala,Bar,400.0,1,Dine-out,Rated,2.3,Budget,Low,Single/Double,Low
+Resto_495,1,0,1944,Jayanagar,Pub,200.0,5,Cafes,Rated,4.1,Budget,High,Multi-Cuisine,High
+Nandhana Palace,0,0,1161,Marathahalli,Pub,1000.0,3,Delivery,Rated,,Mid,,Multi-Cuisine,Medium
+Nandhana Palace,0,1,532,Jayanagar,Pub,600.0,3,Pubs and bars,Rated,3.6,Mid,Medium,Multi-Cuisine,Low
+Nandhana Palace,0,0,1265,Jayanagar,Cafe,600.0,3,Buffet,Rated,,Mid,,Multi-Cuisine,Medium
+Nandhana Palace,1,0,932,HSR Layout,Pub,1200.0,5,Cafes,NEW,,Premium,,Multi-Cuisine,Low
+Pizza Hut,1,1,1238,Koramangala,Fine Dining,1000.0,5,Delivery,Rated,3.0,Mid,Low,Multi-Cuisine,Medium
+Resto_238,1,1,1314,MG Road,Bar,1000.0,1,Buffet,Rated,4.0,Mid,Medium,Single/Double,Medium
+Nandhana Palace,0,0,1778,Whitefield,Cafe,2000.0,1,Delivery,Rated,4.4,Premium,High,Single/Double,Medium
+Pizza Hut,1,0,2511,JP Nagar,Quick Service Restaurant,800.0,2,Cafes,Rated,3.4,Mid,Medium,Single/Double,High
+Resto_35,1,1,105,Whitefield,Pub,800.0,4,Buffet,Rated,2.3,Mid,Low,Multi-Cuisine,Low
+KFC,1,1,2084,Whitefield,Bakery,600.0,4,Cafes,Rated,2.8,Mid,Low,Multi-Cuisine,High
+McDonald's,0,0,2652,JP Nagar,Casual Dining,2000.0,4,Pubs and bars,NEW,,Premium,,Multi-Cuisine,High
+Resto_8,1,1,1259,HSR Layout,Casual Dining,400.0,2,Dine-out,Rated,4.5,Budget,High,Single/Double,Medium
+Resto_795,0,1,1982,MG Road,Quick Service Restaurant,400.0,4,Pubs and bars,Rated,2.9,Budget,Low,Multi-Cuisine,High
+Pizza Hut,1,0,1706,Jayanagar,Bakery,1200.0,2,Delivery,Rated,3.6,Premium,Medium,Single/Double,Medium
+Burger King,1,1,1609,JP Nagar,Quick Service Restaurant,600.0,4,Delivery,Rated,4.5,Mid,High,Multi-Cuisine,Medium
+Empire Restaurant,1,1,2327,MG Road,Bakery,2500.0,2,Drinks & nightlife,Rated,4.9,Luxury,High,Single/Double,High
+Empire Restaurant,1,0,1256,Jayanagar,Pub,600.0,3,Buffet,Rated,4.1,Mid,High,Multi-Cuisine,Medium
+Onesta,0,0,2181,HSR Layout,Bakery,1500.0,4,Pubs and bars,Rated,4.2,Premium,High,Multi-Cuisine,High
+Resto_755,1,0,1796,MG Road,Cafe,400.0,2,Dine-out,Rated,,Budget,,Single/Double,Medium
+Resto_38,0,1,1058,JP Nagar,Quick Service Restaurant,400.0,5,Buffet,Rated,3.0,Budget,Low,Multi-Cuisine,Medium
+Burger King,0,0,589,Jayanagar,Bar,1000.0,2,Drinks & nightlife,Rated,3.8,Mid,Medium,Single/Double,Low
+Resto_965,1,0,419,JP Nagar,Bakery,200.0,1,Drinks & nightlife,Rated,2.4,Budget,Low,Single/Double,Low
+Resto_764,1,1,2599,Koramangala,Bar,1200.0,2,Drinks & nightlife,Rated,,Premium,,Single/Double,High
+Leon Grill,1,1,1848,Whitefield,Quick Service Restaurant,1000.0,3,Buffet,NEW,,Mid,,Multi-Cuisine,Medium
+McDonald's,1,0,1025,Koramangala,Pub,600.0,1,Cafes,Rated,3.6,Mid,Medium,Single/Double,Medium
+Leon Grill,0,1,1943,HSR Layout,Pub,1200.0,5,Dine-out,Rated,4.2,Premium,High,Multi-Cuisine,High
+Resto_79,1,1,2023,Marathahalli,Bar,1200.0,5,Cafes,Rated,4.2,Premium,High,Multi-Cuisine,High
+Resto_622,1,1,580,Koramangala,Fine Dining,1000.0,4,Buffet,Rated,4.6,Mid,High,Multi-Cuisine,Low
+Empire Restaurant,0,1,2967,HSR Layout,Pub,2500.0,5,Delivery,Rated,2.9,Luxury,Low,Multi-Cuisine,High
+Resto_713,0,1,1236,MG Road,Casual Dining,600.0,3,Delivery,Rated,,Mid,,Multi-Cuisine,Medium
+Resto_938,1,0,1227,MG Road,Cafe,2000.0,1,Delivery,Rated,4.6,Premium,High,Single/Double,Medium
+McDonald's,0,0,182,Whitefield,Cafe,2500.0,5,Dine-out,Rated,2.5,Luxury,Low,Multi-Cuisine,Low
+McDonald's,0,1,1306,Marathahalli,Quick Service Restaurant,2000.0,4,Buffet,Rated,4.1,Premium,High,Multi-Cuisine,Medium
+Pizza Hut,1,1,1705,Indiranagar,Cafe,400.0,4,Dine-out,Rated,3.7,Budget,Medium,Multi-Cuisine,Medium
+McDonald's,0,0,1009,Whitefield,Pub,800.0,3,Cafes,Rated,2.6,Mid,Low,Multi-Cuisine,Medium
+Resto_404,0,1,1598,JP Nagar,Pub,400.0,1,Cafes,Rated,3.1,Budget,Medium,Single/Double,Medium
+Pizza Hut,1,1,365,Jayanagar,Quick Service Restaurant,1500.0,3,Delivery,Rated,3.3,Premium,Medium,Multi-Cuisine,Low
+Resto_188,0,1,952,HSR Layout,Casual Dining,600.0,5,Delivery,NEW,,Mid,,Multi-Cuisine,Medium
+Nandhana Palace,0,1,631,HSR Layout,Quick Service Restaurant,400.0,4,Dine-out,Rated,4.6,Budget,High,Multi-Cuisine,Low
+Resto_997,0,1,446,Whitefield,Bar,1000.0,1,Pubs and bars,Rated,3.9,Mid,Medium,Single/Double,Low
+Pizza Hut,0,1,1186,Indiranagar,Fine Dining,3000.0,4,Dine-out,Rated,2.5,Luxury,Low,Multi-Cuisine,Medium
+McDonald's,0,0,86,Jayanagar,Cafe,200.0,3,Buffet,Rated,4.8,Budget,High,Multi-Cuisine,Low
+Resto_17,0,1,1000,JP Nagar,Quick Service Restaurant,1000.0,2,Pubs and bars,Rated,4.6,Mid,High,Single/Double,Medium
+Burger King,0,1,1649,Marathahalli,Cafe,200.0,4,Pubs and bars,Rated,4.0,Budget,Medium,Multi-Cuisine,Medium
+Resto_518,0,1,2322,HSR Layout,Cafe,800.0,2,Pubs and bars,Rated,2.3,Mid,Low,Single/Double,High
+Leon Grill,1,1,489,Koramangala,Bakery,400.0,1,Pubs and bars,NEW,,Budget,,Single/Double,Low
+Resto_899,1,0,1543,Indiranagar,Casual Dining,200.0,1,Delivery,Rated,2.9,Budget,Low,Single/Double,Medium
+Pizza Hut,1,1,2310,MG Road,Quick Service Restaurant,600.0,3,Buffet,Rated,3.0,Mid,Low,Multi-Cuisine,High
+Nandhana Palace,1,0,875,Marathahalli,Pub,1500.0,3,Delivery,Rated,4.1,Premium,High,Multi-Cuisine,Low
+Resto_576,1,1,2331,MG Road,Cafe,2500.0,2,Cafes,NEW,,Luxury,,Single/Double,High
+Onesta,0,1,2418,JP Nagar,Bar,600.0,3,Cafes,Rated,3.0,Mid,Low,Multi-Cuisine,High
+Onesta,0,1,2751,Indiranagar,Casual Dining,400.0,5,Pubs and bars,Rated,,Budget,,Multi-Cuisine,High
+Resto_718,0,1,145,Indiranagar,Quick Service Restaurant,1500.0,1,Dine-out,Rated,2.9,Premium,Low,Single/Double,Low
+Burger King,1,1,2258,HSR Layout,Bakery,2000.0,4,Cafes,Rated,3.9,Premium,Medium,Multi-Cuisine,High
+Empire Restaurant,1,0,2635,,Cafe,1200.0,2,Cafes,Rated,2.2,Premium,Low,Single/Double,High
+Leon Grill,1,1,534,Marathahalli,Fine Dining,1000.0,3,Drinks & nightlife,Rated,2.1,Mid,Low,Multi-Cuisine,Low
+Resto_49,0,0,833,Whitefield,Pub,2000.0,2,Drinks & nightlife,Rated,4.2,Premium,High,Single/Double,Low
+Onesta,0,1,948,,Casual Dining,1200.0,5,Cafes,Rated,4.5,Premium,High,Multi-Cuisine,Low
+Nandhana Palace,1,0,1656,MG Road,Quick Service Restaurant,400.0,1,Pubs and bars,Rated,3.3,Budget,Medium,Single/Double,Medium
+McDonald's,0,1,1529,MG Road,Pub,400.0,4,Pubs and bars,Rated,4.4,Budget,High,Multi-Cuisine,Medium
+Onesta,1,1,986,HSR Layout,Pub,2000.0,3,Buffet,Rated,3.5,Premium,Medium,Multi-Cuisine,Medium
+Nandhana Palace,0,0,2651,MG Road,Casual Dining,3000.0,2,Buffet,Rated,3.7,Luxury,Medium,Single/Double,High
+Leon Grill,0,1,2824,MG Road,Pub,600.0,3,Drinks & nightlife,Rated,2.1,Mid,Low,Multi-Cuisine,High
+Resto_873,1,0,2255,MG Road,Casual Dining,1000.0,1,Buffet,Rated,3.1,Mid,Medium,Single/Double,High
+Onesta,1,0,2207,Whitefield,Fine Dining,2500.0,5,Dine-out,Rated,4.2,Luxury,High,Multi-Cuisine,High
+McDonald's,1,0,2990,Whitefield,Bakery,400.0,5,Drinks & nightlife,Rated,2.2,Budget,Low,Multi-Cuisine,High
+McDonald's,1,1,2835,Marathahalli,Quick Service Restaurant,1000.0,1,Drinks & nightlife,Rated,4.6,Mid,High,Single/Double,High
+Empire Restaurant,0,1,1047,Marathahalli,Bar,3000.0,4,Delivery,Rated,3.0,Luxury,Low,Multi-Cuisine,Medium
+McDonald's,1,0,360,MG Road,Bar,1500.0,1,Cafes,Rated,4.7,Premium,High,Single/Double,Low
+Empire Restaurant,0,1,740,Jayanagar,Fine Dining,800.0,4,Dine-out,Rated,2.4,Mid,Low,Multi-Cuisine,Low
+Resto_959,1,0,1197,HSR Layout,Cafe,200.0,4,Dine-out,Rated,,Budget,,Multi-Cuisine,Medium
+Pizza Hut,0,0,1099,JP Nagar,Bar,2000.0,2,Drinks & nightlife,Rated,4.1,Premium,High,Single/Double,Medium
+Resto_555,1,0,2914,MG Road,Cafe,200.0,3,Drinks & nightlife,Rated,4.7,Budget,High,Multi-Cuisine,High
+Resto_421,1,1,2530,Marathahalli,Cafe,200.0,3,Pubs and bars,Rated,2.8,Budget,Low,Multi-Cuisine,High
+KFC,1,1,76,Indiranagar,Fine Dining,800.0,5,Buffet,Rated,3.5,Mid,Medium,Multi-Cuisine,Low
+Resto_663,1,1,321,Indiranagar,Cafe,400.0,5,Buffet,Rated,4.9,Budget,High,Multi-Cuisine,Low
+Resto_60,0,0,541,JP Nagar,Pub,1000.0,5,Cafes,Rated,2.5,Mid,Low,Multi-Cuisine,Low
+Onesta,1,1,2372,Koramangala,Fine Dining,2500.0,3,Delivery,Rated,4.8,Luxury,High,Multi-Cuisine,High
+Resto_674,0,0,2752,Indiranagar,Fine Dining,2500.0,3,Dine-out,Rated,4.1,Luxury,High,Multi-Cuisine,High
+Resto_465,1,0,2860,Indiranagar,Bar,1500.0,2,Pubs and bars,NEW,,Premium,,Single/Double,High
+McDonald's,1,0,354,Whitefield,Bar,600.0,4,Buffet,Rated,2.9,Mid,Low,Multi-Cuisine,Low
+McDonald's,0,0,2107,Indiranagar,Cafe,600.0,4,Pubs and bars,Rated,4.8,Mid,High,Multi-Cuisine,High
+Onesta,1,1,2817,Whitefield,Pub,2500.0,4,Dine-out,Rated,,Luxury,,Multi-Cuisine,High
+Pizza Hut,0,0,1133,Marathahalli,Bar,2000.0,1,Dine-out,Rated,4.8,Premium,High,Single/Double,Medium
+Nandhana Palace,0,0,848,MG Road,Bakery,800.0,1,Delivery,Rated,2.5,Mid,Low,Single/Double,Low
+Resto_924,0,0,510,MG Road,Quick Service Restaurant,800.0,5,Pubs and bars,Rated,3.8,Mid,Medium,Multi-Cuisine,Low
+Pizza Hut,1,0,938,Koramangala,Bar,800.0,3,Pubs and bars,Rated,4.3,Mid,High,Multi-Cuisine,Low
+Leon Grill,1,0,1155,Koramangala,Quick Service Restaurant,3000.0,2,Cafes,Rated,2.5,Luxury,Low,Single/Double,Medium
+Resto_858,0,1,339,HSR Layout,Fine Dining,1500.0,1,Delivery,Rated,3.6,Premium,Medium,Single/Double,Low
+McDonald's,0,1,1556,Jayanagar,Quick Service Restaurant,1200.0,5,Cafes,Rated,2.2,Premium,Low,Multi-Cuisine,Medium
+KFC,0,1,1013,Whitefield,Bar,1000.0,1,Delivery,Rated,3.9,Mid,Medium,Single/Double,Medium
+Pizza Hut,0,0,329,Koramangala,Bakery,400.0,3,Buffet,Rated,3.4,Budget,Medium,Multi-Cuisine,Low
+Resto_101,0,0,302,Jayanagar,Quick Service Restaurant,2000.0,1,Buffet,Rated,4.4,Premium,High,Single/Double,Low
+Pizza Hut,1,1,1016,MG Road,Bakery,1000.0,1,Delivery,Rated,3.5,Mid,Medium,Single/Double,Medium
+Resto_307,0,1,1565,HSR Layout,Bakery,1500.0,2,Buffet,NEW,,Premium,,Single/Double,Medium
+McDonald's,1,1,460,Jayanagar,Bar,1500.0,5,Pubs and bars,Rated,4.8,Premium,High,Multi-Cuisine,Low
+Pizza Hut,1,1,2636,Jayanagar,Pub,800.0,4,Drinks & nightlife,Rated,4.1,Mid,High,Multi-Cuisine,High
+McDonald's,0,0,1528,MG Road,Bakery,200.0,3,Buffet,Rated,4.7,Budget,High,Multi-Cuisine,Medium
+Resto_355,0,1,347,Marathahalli,Fine Dining,800.0,2,Cafes,Rated,3.0,Mid,Low,Single/Double,Low
+Onesta,0,1,1662,Indiranagar,Pub,1500.0,1,Dine-out,Rated,2.5,Premium,Low,Single/Double,Medium
+Leon Grill,1,1,661,Indiranagar,Bakery,1000.0,5,Buffet,Rated,,Mid,,Multi-Cuisine,Low
+Leon Grill,1,0,1769,Indiranagar,Quick Service Restaurant,1200.0,2,Cafes,Rated,4.1,Premium,High,Single/Double,Medium
+Resto_94,0,0,1583,JP Nagar,Cafe,400.0,4,Buffet,Rated,4.2,Budget,High,Multi-Cuisine,Medium
+Pizza Hut,0,0,646,Whitefield,Casual Dining,200.0,5,Drinks & nightlife,Rated,2.2,Budget,Low,Multi-Cuisine,Low
+Resto_807,1,0,1507,Koramangala,Bakery,1500.0,3,Dine-out,Rated,4.6,Premium,High,Multi-Cuisine,Medium
+Resto_199,0,1,2569,Jayanagar,Bar,2500.0,5,Buffet,Rated,3.3,Luxury,Medium,Multi-Cuisine,High
+Resto_422,0,0,390,Koramangala,Casual Dining,3000.0,3,Drinks & nightlife,Rated,2.7,Luxury,Low,Multi-Cuisine,Low
+Onesta,1,1,2851,Jayanagar,Bakery,2000.0,4,Delivery,Rated,3.7,Premium,Medium,Multi-Cuisine,High
+Onesta,1,0,1056,Marathahalli,Fine Dining,2500.0,1,Dine-out,Rated,3.6,Luxury,Medium,Single/Double,Medium
+Leon Grill,1,1,1193,JP Nagar,Fine Dining,600.0,3,Delivery,Rated,2.1,Mid,Low,Multi-Cuisine,Medium
+Resto_605,0,0,2099,MG Road,Cafe,1500.0,3,Dine-out,Rated,3.4,Premium,Medium,Multi-Cuisine,High
+Empire Restaurant,0,1,1247,Whitefield,Bakery,3000.0,2,Cafes,Rated,3.3,Luxury,Medium,Single/Double,Medium
+Burger King,0,1,2921,Jayanagar,Fine Dining,3000.0,2,Pubs and bars,Rated,4.0,Luxury,Medium,Single/Double,High
+McDonald's,1,0,159,Indiranagar,Casual Dining,600.0,3,Buffet,Rated,3.2,Mid,Medium,Multi-Cuisine,Low
+Resto_184,1,1,2651,Whitefield,Bakery,1000.0,4,Pubs and bars,Rated,3.8,Mid,Medium,Multi-Cuisine,High
+Onesta,1,0,2942,JP Nagar,Fine Dining,2500.0,3,Cafes,Rated,2.9,Luxury,Low,Multi-Cuisine,High
+Onesta,1,0,2925,Koramangala,Pub,600.0,5,Dine-out,Rated,3.1,Mid,Medium,Multi-Cuisine,High
+Resto_250,0,1,1513,HSR Layout,Casual Dining,1500.0,2,Delivery,NEW,,Premium,,Single/Double,Medium
+Nandhana Palace,0,0,1785,JP Nagar,Bar,2500.0,5,Drinks & nightlife,Rated,2.5,Luxury,Low,Multi-Cuisine,Medium
+Leon Grill,1,1,1276,MG Road,Pub,600.0,3,Drinks & nightlife,Rated,2.2,Mid,Low,Multi-Cuisine,Medium
+Resto_287,1,1,2287,JP Nagar,Bar,600.0,4,Pubs and bars,Rated,2.7,Mid,Low,Multi-Cuisine,High
+Resto_457,0,0,2215,Koramangala,Fine Dining,200.0,4,Pubs and bars,Rated,3.1,Budget,Medium,Multi-Cuisine,High
+Resto_409,1,0,113,,Bar,1500.0,3,Dine-out,Rated,2.4,Premium,Low,Multi-Cuisine,Low
+McDonald's,1,1,2744,JP Nagar,Fine Dining,1200.0,4,Cafes,Rated,4.5,Premium,High,Multi-Cuisine,High
+McDonald's,0,1,141,Whitefield,Quick Service Restaurant,600.0,5,Dine-out,Rated,4.4,Mid,High,Multi-Cuisine,Low
+Leon Grill,0,0,1575,Indiranagar,Bakery,400.0,2,Delivery,Rated,4.5,Budget,High,Single/Double,Medium
+Leon Grill,0,0,2049,HSR Layout,Bar,600.0,2,Delivery,Rated,4.5,Mid,High,Single/Double,High
+Nandhana Palace,0,1,1563,Whitefield,Bakery,600.0,1,Buffet,Rated,4.5,Mid,High,Single/Double,Medium
+Resto_682,1,1,173,Jayanagar,Quick Service Restaurant,200.0,3,Pubs and bars,Rated,4.3,Budget,High,Multi-Cuisine,Low
+Resto_401,1,0,2343,Marathahalli,Bakery,2000.0,5,Drinks & nightlife,Rated,4.0,Premium,Medium,Multi-Cuisine,High
+Nandhana Palace,0,1,1624,HSR Layout,Pub,2500.0,3,Drinks & nightlife,Rated,4.0,Luxury,Medium,Multi-Cuisine,Medium
+KFC,1,0,1574,MG Road,Cafe,600.0,4,Buffet,Rated,2.5,Mid,Low,Multi-Cuisine,Medium
+Resto_836,0,0,69,Indiranagar,Casual Dining,600.0,3,Pubs and bars,Rated,2.4,Mid,Low,Multi-Cuisine,Low
+Resto_344,1,1,2699,Marathahalli,Quick Service Restaurant,2000.0,2,Drinks & nightlife,Rated,4.1,Premium,High,Single/Double,High
+Onesta,0,1,883,Jayanagar,Pub,800.0,5,Cafes,Rated,2.1,Mid,Low,Multi-Cuisine,Low
+Nandhana Palace,0,0,666,JP Nagar,Quick Service Restaurant,3000.0,2,Dine-out,Rated,4.4,Luxury,High,Single/Double,Low
+Empire Restaurant,1,0,2807,Whitefield,Bar,800.0,4,Pubs and bars,Rated,2.7,Mid,Low,Multi-Cuisine,High
+Nandhana Palace,1,0,1849,Marathahalli,Casual Dining,3000.0,2,Delivery,Rated,4.2,Luxury,High,Single/Double,Medium
+KFC,1,1,1380,HSR Layout,Fine Dining,400.0,1,Delivery,Rated,4.9,Budget,High,Single/Double,Medium
+Nandhana Palace,0,1,1063,Marathahalli,Cafe,3000.0,2,Pubs and bars,Rated,4.3,Luxury,High,Single/Double,Medium
+Resto_438,0,1,2920,MG Road,Bakery,2000.0,4,Dine-out,Rated,2.3,Premium,Low,Multi-Cuisine,High
+Resto_765,0,0,1076,Marathahalli,Casual Dining,600.0,3,Pubs and bars,Rated,3.3,Mid,Medium,Multi-Cuisine,Medium
+Resto_225,0,0,1819,Marathahalli,Casual Dining,200.0,4,Buffet,Rated,2.2,Budget,Low,Multi-Cuisine,Medium
+Resto_97,1,1,1523,Marathahalli,Bar,600.0,1,Pubs and bars,Rated,4.8,Mid,High,Single/Double,Medium
+Pizza Hut,0,1,1139,HSR Layout,Bar,2000.0,4,Pubs and bars,Rated,3.2,Premium,Medium,Multi-Cuisine,Medium
+Leon Grill,1,1,1085,JP Nagar,Pub,1000.0,2,Pubs and bars,Rated,2.5,Mid,Low,Single/Double,Medium
+Burger King,0,1,672,Whitefield,Bakery,1200.0,1,Buffet,Rated,,Premium,,Single/Double,Low
+Resto_852,0,0,2786,Jayanagar,Casual Dining,2500.0,3,Dine-out,Rated,3.6,Luxury,Medium,Multi-Cuisine,High
+Nandhana Palace,0,0,1956,Whitefield,Cafe,2500.0,2,Delivery,Rated,4.6,Luxury,High,Single/Double,High
+Burger King,0,0,2142,JP Nagar,Casual Dining,1200.0,2,Cafes,Rated,3.6,Premium,Medium,Single/Double,High
+Resto_830,0,1,258,Koramangala,Bakery,1200.0,3,Drinks & nightlife,Rated,4.8,Premium,High,Multi-Cuisine,Low
+Burger King,1,1,642,Marathahalli,Bar,800.0,4,Buffet,Rated,,Mid,,Multi-Cuisine,Low
+Leon Grill,1,0,1569,HSR Layout,Fine Dining,1000.0,4,Dine-out,Rated,3.2,Mid,Medium,Multi-Cuisine,Medium
+Burger King,0,1,1673,Marathahalli,Bakery,200.0,2,Pubs and bars,Rated,4.5,Budget,High,Single/Double,Medium
+Resto_311,1,0,2749,HSR Layout,Bar,2000.0,2,Cafes,Rated,2.6,Premium,Low,Single/Double,High
+Resto_373,0,0,502,Marathahalli,Fine Dining,400.0,5,Delivery,Rated,3.5,Budget,Medium,Multi-Cuisine,Low
+Resto_134,1,0,2255,JP Nagar,Quick Service Restaurant,1200.0,4,Buffet,Rated,2.7,Premium,Low,Multi-Cuisine,High
+Pizza Hut,0,0,210,Whitefield,Bar,400.0,4,Dine-out,Rated,2.5,Budget,Low,Multi-Cuisine,Low
+Burger King,1,1,1532,Whitefield,Quick Service Restaurant,400.0,1,Drinks & nightlife,Rated,3.9,Budget,Medium,Single/Double,Medium
+Empire Restaurant,1,0,603,Whitefield,Cafe,1500.0,5,Cafes,Rated,4.7,Premium,High,Multi-Cuisine,Low
+McDonald's,0,0,1769,Whitefield,Casual Dining,400.0,4,Buffet,Rated,2.2,Budget,Low,Multi-Cuisine,Medium
+Nandhana Palace,1,0,1598,MG Road,Pub,600.0,3,Buffet,Rated,3.1,Mid,Medium,Multi-Cuisine,Medium
+Resto_243,1,0,2987,JP Nagar,Casual Dining,3000.0,5,Dine-out,Rated,4.7,Luxury,High,Multi-Cuisine,High
+Resto_709,0,1,571,Jayanagar,Fine Dining,600.0,3,Dine-out,Rated,3.6,Mid,Medium,Multi-Cuisine,Low
+Resto_589,1,0,1480,MG Road,Bakery,200.0,2,Drinks & nightlife,NEW,,Budget,,Single/Double,Medium
+Resto_32,0,1,1613,Koramangala,Casual Dining,1000.0,4,Drinks & nightlife,Rated,3.5,Mid,Medium,Multi-Cuisine,Medium
+Resto_804,1,0,1300,Koramangala,Casual Dining,2500.0,1,Drinks & nightlife,Rated,2.4,Luxury,Low,Single/Double,Medium
+Resto_223,0,0,1071,JP Nagar,Casual Dining,3000.0,5,Drinks & nightlife,Rated,,Luxury,,Multi-Cuisine,Medium
+Onesta,0,1,1311,HSR Layout,Quick Service Restaurant,600.0,3,Dine-out,Rated,4.1,Mid,High,Multi-Cuisine,Medium
+Burger King,0,1,2728,JP Nagar,Cafe,600.0,2,Dine-out,Rated,4.5,Mid,High,Single/Double,High
+Pizza Hut,0,0,564,Whitefield,Casual Dining,1500.0,3,Pubs and bars,Rated,3.8,Premium,Medium,Multi-Cuisine,Low
+Burger King,1,1,377,Marathahalli,Fine Dining,3000.0,4,Cafes,Rated,3.6,Luxury,Medium,Multi-Cuisine,Low
+Resto_681,1,1,643,MG Road,Bar,1200.0,2,Delivery,Rated,2.6,Premium,Low,Single/Double,Low
+Resto_186,0,0,653,Indiranagar,Cafe,200.0,2,Drinks & nightlife,Rated,4.9,Budget,High,Single/Double,Low
+Resto_947,0,1,1103,HSR Layout,Quick Service Restaurant,600.0,3,Buffet,Rated,2.4,Mid,Low,Multi-Cuisine,Medium
+Resto_180,0,0,850,Marathahalli,Quick Service Restaurant,1000.0,4,Drinks & nightlife,Rated,3.6,Mid,Medium,Multi-Cuisine,Low
+Onesta,0,0,2968,MG Road,Casual Dining,600.0,5,Buffet,Rated,3.7,Mid,Medium,Multi-Cuisine,High
+Resto_399,0,1,313,Marathahalli,Bar,2500.0,4,Delivery,Rated,3.8,Luxury,Medium,Multi-Cuisine,Low
+Nandhana Palace,0,1,2079,Koramangala,Bakery,200.0,4,Dine-out,Rated,3.6,Budget,Medium,Multi-Cuisine,High
+Resto_533,1,1,2087,HSR Layout,Casual Dining,400.0,5,Cafes,Rated,3.9,Budget,Medium,Multi-Cuisine,High
+Resto_809,1,1,2534,JP Nagar,Bakery,600.0,5,Buffet,Rated,4.1,Mid,High,Multi-Cuisine,High
+Resto_271,1,1,409,Whitefield,Bar,1500.0,2,Delivery,Rated,4.0,Premium,Medium,Single/Double,Low
+McDonald's,1,1,2641,HSR Layout,Bakery,3000.0,3,Dine-out,Rated,4.1,Luxury,High,Multi-Cuisine,High
+Leon Grill,0,0,1536,Marathahalli,Casual Dining,600.0,3,Buffet,Rated,3.3,Mid,Medium,Multi-Cuisine,Medium
+Empire Restaurant,0,0,725,Jayanagar,Fine Dining,3000.0,2,Cafes,Rated,4.3,Luxury,High,Single/Double,Low
+Resto_514,0,0,1427,Marathahalli,Fine Dining,800.0,3,Pubs and bars,Rated,4.2,Mid,High,Multi-Cuisine,Medium
+Resto_588,0,1,1991,HSR Layout,Fine Dining,2500.0,4,Pubs and bars,Rated,4.9,Luxury,High,Multi-Cuisine,High
+Burger King,0,0,2197,Jayanagar,Quick Service Restaurant,400.0,1,Buffet,NEW,,Budget,,Single/Double,High
+Empire Restaurant,1,1,2734,JP Nagar,Bar,2500.0,4,Cafes,Rated,4.3,Luxury,High,Multi-Cuisine,High
+Pizza Hut,0,0,1122,Marathahalli,Cafe,3000.0,1,Delivery,Rated,2.1,Luxury,Low,Single/Double,Medium
+Resto_181,1,0,1224,Whitefield,Bar,2000.0,2,Cafes,Rated,2.1,Premium,Low,Single/Double,Medium
+Pizza Hut,1,0,167,HSR Layout,Pub,2000.0,2,Dine-out,Rated,3.3,Premium,Medium,Single/Double,Low
+McDonald's,1,0,1228,Marathahalli,Quick Service Restaurant,2000.0,1,Buffet,Rated,3.9,Premium,Medium,Single/Double,Medium
+Resto_316,1,0,614,Jayanagar,Bar,1500.0,2,Pubs and bars,Rated,3.9,Premium,Medium,Single/Double,Low
+Leon Grill,0,1,1441,Whitefield,Casual Dining,1500.0,5,Delivery,Rated,3.5,Premium,Medium,Multi-Cuisine,Medium
+Resto_838,1,1,1475,JP Nagar,Quick Service Restaurant,1200.0,1,Buffet,NEW,,Premium,,Single/Double,Medium
+Resto_598,0,1,2524,MG Road,Bar,1500.0,1,Cafes,Rated,3.1,Premium,Medium,Single/Double,High
+Empire Restaurant,1,0,948,Koramangala,Quick Service Restaurant,2000.0,3,Pubs and bars,Rated,4.0,Premium,Medium,Multi-Cuisine,Low
+Resto_623,0,1,448,Koramangala,Bar,1000.0,1,Dine-out,Rated,2.7,Mid,Low,Single/Double,Low
+Leon Grill,1,1,1886,JP Nagar,Cafe,600.0,3,Buffet,Rated,3.6,Mid,Medium,Multi-Cuisine,High
+Pizza Hut,1,1,2511,JP Nagar,Pub,200.0,4,Cafes,NEW,,Budget,,Multi-Cuisine,High
+Pizza Hut,1,0,920,Jayanagar,Quick Service Restaurant,600.0,2,Delivery,Rated,,Mid,,Single/Double,Low
+Resto_472,1,0,2342,Koramangala,Fine Dining,800.0,2,Delivery,NEW,,Mid,,Single/Double,High
+Resto_869,0,0,1398,Whitefield,Bar,2500.0,5,Drinks & nightlife,Rated,4.9,Luxury,High,Multi-Cuisine,Medium
+Burger King,1,1,2914,MG Road,Bar,1500.0,3,Pubs and bars,NEW,,Premium,,Multi-Cuisine,High
+Pizza Hut,1,1,1704,HSR Layout,Bar,1500.0,5,Dine-out,Rated,,Premium,,Multi-Cuisine,Medium
+Pizza Hut,1,1,1256,MG Road,Fine Dining,600.0,2,Cafes,Rated,2.3,Mid,Low,Single/Double,Medium
+Burger King,1,1,987,HSR Layout,Pub,400.0,5,Buffet,Rated,3.5,Budget,Medium,Multi-Cuisine,Medium
+Empire Restaurant,0,0,856,Koramangala,Cafe,2500.0,4,Buffet,Rated,4.1,Luxury,High,Multi-Cuisine,Low
+Burger King,1,0,2200,Indiranagar,Fine Dining,200.0,5,Drinks & nightlife,Rated,4.6,Budget,High,Multi-Cuisine,High
+McDonald's,1,0,1646,Koramangala,Cafe,3000.0,2,Dine-out,Rated,3.1,Luxury,Medium,Single/Double,Medium
+Resto_991,1,0,574,JP Nagar,Bar,1000.0,5,Dine-out,Rated,3.1,Mid,Medium,Multi-Cuisine,Low
+Nandhana Palace,1,0,2876,MG Road,Bar,800.0,5,Cafes,Rated,3.6,Mid,Medium,Multi-Cuisine,High
+Resto_501,1,0,2141,Indiranagar,Bakery,200.0,3,Drinks & nightlife,Rated,4.4,Budget,High,Multi-Cuisine,High
+Leon Grill,1,0,321,MG Road,Fine Dining,200.0,1,Dine-out,Rated,2.4,Budget,Low,Single/Double,Low
+McDonald's,1,0,2229,Jayanagar,Bakery,800.0,4,Cafes,Rated,2.8,Mid,Low,Multi-Cuisine,High
+KFC,0,0,225,HSR Layout,Pub,2500.0,5,Dine-out,NEW,,Luxury,,Multi-Cuisine,Low
+Onesta,0,0,1810,Jayanagar,Casual Dining,1500.0,5,Drinks & nightlife,Rated,4.2,Premium,High,Multi-Cuisine,Medium
+McDonald's,0,1,1259,Indiranagar,Quick Service Restaurant,600.0,5,Dine-out,Rated,4.8,Mid,High,Multi-Cuisine,Medium
+KFC,0,0,1675,Marathahalli,Cafe,1500.0,3,Buffet,Rated,2.2,Premium,Low,Multi-Cuisine,Medium
+Resto_325,0,1,1448,Indiranagar,Cafe,2500.0,3,Buffet,Rated,4.0,Luxury,Medium,Multi-Cuisine,Medium
+McDonald's,1,1,167,JP Nagar,Quick Service Restaurant,2500.0,2,Drinks & nightlife,Rated,3.3,Luxury,Medium,Single/Double,Low
+Pizza Hut,1,0,1550,Indiranagar,Pub,400.0,3,Delivery,Rated,4.8,Budget,High,Multi-Cuisine,Medium
+Empire Restaurant,0,0,393,Indiranagar,Pub,2500.0,2,Buffet,NEW,,Luxury,,Single/Double,Low
+Burger King,0,1,1919,Whitefield,Quick Service Restaurant,400.0,4,Delivery,Rated,3.0,Budget,Low,Multi-Cuisine,High
+Pizza Hut,1,1,826,Whitefield,Cafe,2500.0,1,Pubs and bars,Rated,3.3,Luxury,Medium,Single/Double,Low
+Resto_698,0,0,124,Marathahalli,Pub,2500.0,4,Delivery,Rated,4.8,Luxury,High,Multi-Cuisine,Low
+Leon Grill,0,1,695,Whitefield,Cafe,3000.0,1,Dine-out,Rated,3.3,Luxury,Medium,Single/Double,Low
+Resto_462,0,0,118,MG Road,Fine Dining,2500.0,2,Buffet,Rated,2.2,Luxury,Low,Single/Double,Low
+Pizza Hut,0,0,2898,JP Nagar,Pub,400.0,2,Buffet,NEW,,Budget,,Single/Double,High
+Onesta,0,1,2259,MG Road,Casual Dining,1000.0,1,Buffet,Rated,,Mid,,Single/Double,High
+Resto_673,1,1,1077,Indiranagar,Bar,1200.0,2,Drinks & nightlife,Rated,3.3,Premium,Medium,Single/Double,Medium
+Resto_660,0,0,2938,HSR Layout,Casual Dining,2500.0,3,Delivery,Rated,,Luxury,,Multi-Cuisine,High
+Nandhana Palace,0,0,1052,Indiranagar,Bar,3000.0,4,Drinks & nightlife,Rated,2.1,Luxury,Low,Multi-Cuisine,Medium
+Resto_309,1,1,1695,MG Road,Quick Service Restaurant,600.0,4,Buffet,Rated,4.6,Mid,High,Multi-Cuisine,Medium
+Resto_165,0,1,1407,Indiranagar,Bar,1500.0,4,Drinks & nightlife,Rated,,Premium,,Multi-Cuisine,Medium
+Resto_574,1,1,547,Indiranagar,Casual Dining,2000.0,3,Dine-out,Rated,3.4,Premium,Medium,Multi-Cuisine,Low
+Leon Grill,0,0,652,Koramangala,Pub,1500.0,4,Drinks & nightlife,Rated,4.4,Premium,High,Multi-Cuisine,Low
+Empire Restaurant,0,1,2016,MG Road,Bakery,600.0,4,Dine-out,Rated,3.0,Mid,Low,Multi-Cuisine,High
+Resto_697,1,1,1510,Whitefield,Pub,1000.0,1,Cafes,Rated,3.0,Mid,Low,Single/Double,Medium
+KFC,1,0,1597,HSR Layout,Bakery,600.0,2,Cafes,Rated,3.7,Mid,Medium,Single/Double,Medium
+KFC,1,0,780,JP Nagar,Casual Dining,3000.0,4,Delivery,Rated,4.4,Luxury,High,Multi-Cuisine,Low
+Resto_773,0,0,2832,Marathahalli,Bar,400.0,3,Pubs and bars,Rated,4.5,Budget,High,Multi-Cuisine,High
+McDonald's,0,1,353,Marathahalli,Cafe,3000.0,2,Drinks & nightlife,Rated,2.8,Luxury,Low,Single/Double,Low
+Pizza Hut,1,1,2373,Indiranagar,Casual Dining,1000.0,4,Delivery,Rated,3.9,Mid,Medium,Multi-Cuisine,High
+Leon Grill,1,0,1857,Indiranagar,Cafe,800.0,4,Dine-out,Rated,4.0,Mid,Medium,Multi-Cuisine,Medium
+Resto_145,0,0,1130,MG Road,Quick Service Restaurant,2000.0,4,Delivery,Rated,2.5,Premium,Low,Multi-Cuisine,Medium
+Burger King,0,1,1008,JP Nagar,Cafe,1500.0,2,Pubs and bars,Rated,2.2,Premium,Low,Single/Double,Medium
+Nandhana Palace,0,1,380,JP Nagar,Quick Service Restaurant,400.0,1,Cafes,Rated,4.5,Budget,High,Single/Double,Low
+Resto_723,0,0,2043,,Pub,1500.0,2,Buffet,Rated,4.5,Premium,High,Single/Double,High
+Nandhana Palace,0,0,2942,MG Road,Bakery,400.0,4,Pubs and bars,Rated,3.7,Budget,Medium,Multi-Cuisine,High
+Leon Grill,1,0,1737,Marathahalli,Cafe,1000.0,5,Buffet,Rated,2.3,Mid,Low,Multi-Cuisine,Medium
+Nandhana Palace,1,1,2917,Marathahalli,Bar,200.0,4,Drinks & nightlife,Rated,2.2,Budget,Low,Multi-Cuisine,High
+Burger King,0,1,633,HSR Layout,Bar,2500.0,2,Cafes,Rated,,Luxury,,Single/Double,Low
+Resto_297,0,0,2824,Indiranagar,Pub,200.0,3,Cafes,Rated,4.4,Budget,High,Multi-Cuisine,High
+Burger King,0,1,166,Indiranagar,Bar,400.0,3,Dine-out,Rated,2.8,Budget,Low,Multi-Cuisine,Low
+Onesta,1,1,1478,Jayanagar,Cafe,600.0,5,Delivery,Rated,2.0,Mid,Low,Multi-Cuisine,Medium
+Leon Grill,0,1,1257,MG Road,Bar,2000.0,3,Pubs and bars,Rated,2.6,Premium,Low,Multi-Cuisine,Medium
+Resto_339,1,1,2655,Koramangala,Cafe,1500.0,4,Cafes,Rated,,Premium,,Multi-Cuisine,High
+Leon Grill,1,0,833,Marathahalli,Cafe,400.0,5,Pubs and bars,NEW,,Budget,,Multi-Cuisine,Low
+Leon Grill,0,0,1442,HSR Layout,Fine Dining,800.0,1,Dine-out,Rated,4.9,Mid,High,Single/Double,Medium
+Resto_93,1,1,1270,MG Road,Bar,800.0,5,Drinks & nightlife,Rated,2.9,Mid,Low,Multi-Cuisine,Medium
+McDonald's,0,1,27,JP Nagar,Casual Dining,200.0,1,Cafes,Rated,4.4,Budget,High,Single/Double,Low
+Nandhana Palace,0,1,838,Indiranagar,Fine Dining,600.0,1,Cafes,Rated,4.7,Mid,High,Single/Double,Low
+Resto_10,1,1,2899,Koramangala,Cafe,1200.0,1,Pubs and bars,Rated,,Premium,,Single/Double,High
+KFC,1,1,93,JP Nagar,Pub,400.0,2,Buffet,Rated,4.1,Budget,High,Single/Double,Low
+Resto_23,0,1,156,Indiranagar,Pub,2500.0,4,Delivery,Rated,4.9,Luxury,High,Multi-Cuisine,Low
+Leon Grill,0,1,568,,Bar,2500.0,4,Drinks & nightlife,Rated,2.6,Luxury,Low,Multi-Cuisine,Low
+Resto_693,1,0,518,MG Road,Quick Service Restaurant,200.0,5,Buffet,Rated,3.6,Budget,Medium,Multi-Cuisine,Low
+Resto_871,0,1,1685,Whitefield,Quick Service Restaurant,1000.0,5,Dine-out,Rated,3.5,Mid,Medium,Multi-Cuisine,Medium
+Resto_749,1,0,1826,HSR Layout,Cafe,1200.0,3,Buffet,Rated,3.0,Premium,Low,Multi-Cuisine,Medium
+Leon Grill,0,1,517,Indiranagar,Fine Dining,400.0,5,Pubs and bars,NEW,,Budget,,Multi-Cuisine,Low
+Resto_393,1,0,17,Indiranagar,Cafe,400.0,5,Cafes,Rated,4.2,Budget,High,Multi-Cuisine,Low
+Resto_621,0,0,1423,Whitefield,Fine Dining,3000.0,5,Dine-out,Rated,4.3,Luxury,High,Multi-Cuisine,Medium
+Empire Restaurant,0,0,2432,Koramangala,Fine Dining,200.0,1,Cafes,Rated,3.8,Budget,Medium,Single/Double,High
+Resto_315,1,1,2892,Marathahalli,Fine Dining,2500.0,3,Buffet,NEW,,Luxury,,Multi-Cuisine,High
+Resto_217,0,0,2808,Koramangala,Quick Service Restaurant,3000.0,4,Buffet,Rated,2.6,Luxury,Low,Multi-Cuisine,High
+KFC,1,0,2230,Marathahalli,Quick Service Restaurant,200.0,5,Drinks & nightlife,Rated,3.0,Budget,Low,Multi-Cuisine,High
+Pizza Hut,1,1,2586,JP Nagar,Fine Dining,200.0,3,Dine-out,Rated,4.2,Budget,High,Multi-Cuisine,High
+Resto_55,1,1,931,Indiranagar,Bakery,2000.0,1,Delivery,Rated,4.7,Premium,High,Single/Double,Low
+Pizza Hut,0,0,68,JP Nagar,Quick Service Restaurant,3000.0,1,Drinks & nightlife,Rated,2.9,Luxury,Low,Single/Double,Low
+Resto_197,0,1,396,Indiranagar,Fine Dining,2500.0,3,Buffet,Rated,4.0,Luxury,Medium,Multi-Cuisine,Low
+Resto_176,0,1,1244,HSR Layout,Bakery,2500.0,3,Delivery,Rated,2.8,Luxury,Low,Multi-Cuisine,Medium
+Onesta,0,1,2613,JP Nagar,Casual Dining,800.0,3,Drinks & nightlife,Rated,,Mid,,Multi-Cuisine,High
+Resto_540,1,0,2622,Indiranagar,Quick Service Restaurant,1000.0,3,Cafes,NEW,,Mid,,Multi-Cuisine,High
+Resto_306,0,0,2053,Whitefield,Bar,1500.0,1,Dine-out,Rated,2.9,Premium,Low,Single/Double,High
+Nandhana Palace,1,1,2401,Koramangala,Quick Service Restaurant,400.0,2,Dine-out,Rated,3.1,Budget,Medium,Single/Double,High
+Leon Grill,0,1,1676,Marathahalli,Bar,2500.0,5,Drinks & nightlife,Rated,3.2,Luxury,Medium,Multi-Cuisine,Medium
+Resto_99,0,1,1309,JP Nagar,Fine Dining,2500.0,1,Pubs and bars,Rated,4.8,Luxury,High,Single/Double,Medium
+Burger King,0,1,6,Indiranagar,Casual Dining,1500.0,4,Pubs and bars,Rated,4.4,Premium,High,Multi-Cuisine,Low
+Resto_410,1,0,2255,Jayanagar,Fine Dining,200.0,1,Buffet,Rated,2.8,Budget,Low,Single/Double,High
+Pizza Hut,0,0,2913,Indiranagar,Bar,600.0,1,Pubs and bars,Rated,4.4,Mid,High,Single/Double,High
+Nandhana Palace,1,1,1170,Marathahalli,Bar,2500.0,1,Cafes,Rated,2.2,Luxury,Low,Single/Double,Medium
+Burger King,0,0,2741,,Cafe,800.0,2,Cafes,NEW,,Mid,,Single/Double,High
+Resto_920,0,0,2360,HSR Layout,Pub,200.0,1,Buffet,Rated,2.4,Budget,Low,Single/Double,High
+Pizza Hut,0,1,1550,Indiranagar,Casual Dining,1000.0,4,Buffet,Rated,3.6,Mid,Medium,Multi-Cuisine,Medium
+Resto_156,0,1,1572,Marathahalli,Bakery,400.0,4,Delivery,Rated,2.6,Budget,Low,Multi-Cuisine,Medium
+Resto_950,1,1,1208,Jayanagar,Pub,800.0,5,Pubs and bars,Rated,3.8,Mid,Medium,Multi-Cuisine,Medium
+Resto_993,1,0,1515,Indiranagar,Cafe,200.0,5,Cafes,Rated,4.3,Budget,High,Multi-Cuisine,Medium
+Resto_692,0,1,789,Whitefield,Quick Service Restaurant,1500.0,4,Buffet,Rated,2.0,Premium,Low,Multi-Cuisine,Low
+Nandhana Palace,1,1,1485,,Bar,1000.0,4,Dine-out,Rated,2.9,Mid,Low,Multi-Cuisine,Medium
+Resto_424,0,1,523,Marathahalli,Bar,1000.0,3,Cafes,Rated,2.9,Mid,Low,Multi-Cuisine,Low
+KFC,0,0,2928,Jayanagar,Fine Dining,2500.0,4,Delivery,Rated,4.3,Luxury,High,Multi-Cuisine,High
+Nandhana Palace,0,0,763,HSR Layout,Pub,2500.0,4,Pubs and bars,Rated,3.5,Luxury,Medium,Multi-Cuisine,Low
+McDonald's,1,1,1117,Marathahalli,Pub,800.0,2,Cafes,Rated,4.2,Mid,High,Single/Double,Medium
+Onesta,0,0,648,JP Nagar,Pub,600.0,5,Cafes,Rated,,Mid,,Multi-Cuisine,Low
+Resto_208,0,1,232,MG Road,Fine Dining,1000.0,3,Cafes,Rated,4.2,Mid,High,Multi-Cuisine,Low
+Pizza Hut,0,1,1162,Whitefield,Quick Service Restaurant,2500.0,5,Dine-out,Rated,3.4,Luxury,Medium,Multi-Cuisine,Medium
+Resto_564,1,0,2382,MG Road,Cafe,2000.0,4,Dine-out,Rated,2.8,Premium,Low,Multi-Cuisine,High
+Leon Grill,0,0,1343,Whitefield,Quick Service Restaurant,2000.0,4,Buffet,Rated,,Premium,,Multi-Cuisine,Medium
+Nandhana Palace,0,0,2283,Whitefield,Quick Service Restaurant,400.0,1,Drinks & nightlife,Rated,3.0,Budget,Low,Single/Double,High
+McDonald's,1,1,2936,Koramangala,Fine Dining,2500.0,2,Dine-out,Rated,4.0,Luxury,Medium,Single/Double,High
+KFC,0,1,1782,Indiranagar,Fine Dining,1200.0,2,Dine-out,Rated,4.4,Premium,High,Single/Double,Medium
+McDonald's,1,0,2593,Indiranagar,Pub,600.0,5,Dine-out,Rated,2.2,Mid,Low,Multi-Cuisine,High
+Resto_747,0,1,1536,Koramangala,Casual Dining,1000.0,1,Delivery,Rated,3.8,Mid,Medium,Single/Double,Medium
+Nandhana Palace,0,0,2198,Marathahalli,Cafe,600.0,5,Cafes,Rated,4.5,Mid,High,Multi-Cuisine,High
+Onesta,0,0,2117,Indiranagar,Bakery,2500.0,4,Dine-out,Rated,2.1,Luxury,Low,Multi-Cuisine,High
+Resto_536,1,1,1489,Jayanagar,Bakery,1000.0,1,Pubs and bars,Rated,3.5,Mid,Medium,Single/Double,Medium
+McDonald's,0,1,975,HSR Layout,Casual Dining,3000.0,5,Delivery,Rated,4.7,Luxury,High,Multi-Cuisine,Medium
+McDonald's,0,0,2484,Indiranagar,Bar,1000.0,3,Delivery,Rated,2.5,Mid,Low,Multi-Cuisine,High
+McDonald's,1,1,522,Whitefield,Casual Dining,2500.0,3,Drinks & nightlife,Rated,3.5,Luxury,Medium,Multi-Cuisine,Low
+Resto_506,0,0,2062,Koramangala,Cafe,400.0,1,Buffet,Rated,4.2,Budget,High,Single/Double,High
+Nandhana Palace,1,1,720,Koramangala,Bar,200.0,4,Drinks & nightlife,Rated,2.5,Budget,Low,Multi-Cuisine,Low
+Leon Grill,0,1,779,Indiranagar,Casual Dining,200.0,4,Cafes,Rated,4.3,Budget,High,Multi-Cuisine,Low
+Onesta,1,0,1593,JP Nagar,Cafe,800.0,5,Dine-out,Rated,4.5,Mid,High,Multi-Cuisine,Medium
+Resto_861,0,1,2678,Jayanagar,Bar,1200.0,4,Pubs and bars,Rated,,Premium,,Multi-Cuisine,High
+Resto_204,0,0,507,Koramangala,Cafe,2000.0,3,Dine-out,Rated,3.8,Premium,Medium,Multi-Cuisine,Low
+KFC,0,1,2377,Koramangala,Bar,2000.0,3,Dine-out,Rated,4.2,Premium,High,Multi-Cuisine,High
+McDonald's,1,0,718,MG Road,Quick Service Restaurant,3000.0,3,Buffet,Rated,3.7,Luxury,Medium,Multi-Cuisine,Low
+KFC,0,1,2048,Indiranagar,Bar,400.0,5,Buffet,Rated,4.8,Budget,High,Multi-Cuisine,High
+Pizza Hut,0,1,1456,HSR Layout,Fine Dining,2500.0,3,Pubs and bars,Rated,2.0,Luxury,Low,Multi-Cuisine,Medium
+KFC,1,1,1395,HSR Layout,Bar,800.0,5,Delivery,Rated,3.1,Mid,Medium,Multi-Cuisine,Medium
+Resto_743,0,1,861,Jayanagar,Quick Service Restaurant,600.0,2,Buffet,Rated,4.7,Mid,High,Single/Double,Low
+Resto_483,1,1,1532,JP Nagar,Pub,2500.0,4,Dine-out,Rated,3.1,Luxury,Medium,Multi-Cuisine,Medium
+Resto_365,0,1,1929,Marathahalli,Casual Dining,1500.0,4,Pubs and bars,Rated,2.6,Premium,Low,Multi-Cuisine,High
+Resto_910,1,1,978,MG Road,Casual Dining,2500.0,4,Buffet,Rated,4.4,Luxury,High,Multi-Cuisine,Medium
+Empire Restaurant,1,0,39,JP Nagar,Casual Dining,800.0,4,Pubs and bars,Rated,4.0,Mid,Medium,Multi-Cuisine,Low
+Resto_13,0,0,240,Jayanagar,Bakery,1000.0,1,Cafes,Rated,3.2,Mid,Medium,Single/Double,Low
+Resto_891,1,0,414,Jayanagar,Fine Dining,2500.0,5,Drinks & nightlife,Rated,2.5,Luxury,Low,Multi-Cuisine,Low
+KFC,1,0,1753,Jayanagar,Pub,200.0,2,Buffet,Rated,3.8,Budget,Medium,Single/Double,Medium
+Resto_829,1,0,53,Whitefield,Fine Dining,3000.0,2,Buffet,Rated,3.2,Luxury,Medium,Single/Double,Low
+Resto_51,1,0,559,Indiranagar,Quick Service Restaurant,200.0,4,Dine-out,Rated,3.7,Budget,Medium,Multi-Cuisine,Low
+Burger King,0,1,2057,JP Nagar,Bar,400.0,1,Pubs and bars,Rated,2.1,Budget,Low,Single/Double,High
+Resto_815,1,0,454,HSR Layout,Fine Dining,3000.0,3,Buffet,Rated,4.7,Luxury,High,Multi-Cuisine,Low
+Leon Grill,0,0,2989,HSR Layout,Fine Dining,2500.0,3,Delivery,Rated,4.7,Luxury,High,Multi-Cuisine,High
+Burger King,1,1,375,HSR Layout,Bakery,1000.0,4,Dine-out,Rated,4.8,Mid,High,Multi-Cuisine,Low
+Resto_445,1,0,26,HSR Layout,Bar,1000.0,4,Pubs and bars,Rated,4.2,Mid,High,Multi-Cuisine,Low
+Resto_31,0,0,1716,HSR Layout,Bakery,2000.0,2,Pubs and bars,Rated,4.5,Premium,High,Single/Double,Medium
+Leon Grill,1,1,1115,,Pub,2000.0,5,Buffet,Rated,2.5,Premium,Low,Multi-Cuisine,Medium
+Resto_833,1,0,2301,Jayanagar,Bar,3000.0,3,Buffet,Rated,3.8,Luxury,Medium,Multi-Cuisine,High
+Resto_884,1,1,415,Whitefield,Bar,2000.0,2,Dine-out,NEW,,Premium,,Single/Double,Low
+Resto_685,0,0,2184,HSR Layout,Bakery,1500.0,1,Dine-out,Rated,4.6,Premium,High,Single/Double,High
+Resto_614,1,0,1307,Jayanagar,Bar,800.0,5,Drinks & nightlife,Rated,,Mid,,Multi-Cuisine,Medium
+Pizza Hut,1,1,1162,Koramangala,Bakery,1200.0,3,Pubs and bars,Rated,2.6,Premium,Low,Multi-Cuisine,Medium
+Burger King,0,1,2949,JP Nagar,Bakery,2000.0,5,Buffet,Rated,4.4,Premium,High,Multi-Cuisine,High
+Burger King,0,0,225,Indiranagar,Bar,1000.0,4,Delivery,NEW,,Mid,,Multi-Cuisine,Low
+Empire Restaurant,1,1,1322,JP Nagar,Pub,400.0,4,Cafes,Rated,3.4,Budget,Medium,Multi-Cuisine,Medium
+Resto_402,1,1,2391,Koramangala,Bar,1200.0,3,Delivery,Rated,3.1,Premium,Medium,Multi-Cuisine,High
+Resto_20,0,1,1493,Koramangala,Quick Service Restaurant,1200.0,2,Dine-out,Rated,2.1,Premium,Low,Single/Double,Medium
+Onesta,0,0,2353,Whitefield,Bakery,1500.0,2,Buffet,Rated,4.9,Premium,High,Single/Double,High
+McDonald's,1,0,1176,Whitefield,Cafe,1000.0,1,Delivery,Rated,4.2,Mid,High,Single/Double,Medium
+Resto_157,0,1,2028,Indiranagar,Pub,2500.0,1,Pubs and bars,Rated,3.6,Luxury,Medium,Single/Double,High
+Resto_843,0,0,2471,MG Road,Cafe,1500.0,2,Buffet,Rated,,Premium,,Single/Double,High
+Nandhana Palace,0,0,1882,Koramangala,Casual Dining,600.0,2,Pubs and bars,Rated,3.1,Mid,Medium,Single/Double,High
+Nandhana Palace,0,0,1124,JP Nagar,Pub,200.0,4,Cafes,Rated,4.0,Budget,Medium,Multi-Cuisine,Medium
+Leon Grill,0,1,2852,MG Road,Fine Dining,1200.0,2,Drinks & nightlife,Rated,4.8,Premium,High,Single/Double,High
+Onesta,0,0,1865,JP Nagar,Bar,800.0,2,Drinks & nightlife,Rated,3.6,Mid,Medium,Single/Double,High
+KFC,0,0,1854,Jayanagar,Cafe,2500.0,4,Dine-out,Rated,4.8,Luxury,High,Multi-Cuisine,Medium
+Resto_220,0,0,715,Koramangala,Bar,400.0,3,Dine-out,Rated,2.3,Budget,Low,Multi-Cuisine,Low
+Resto_716,0,0,457,Jayanagar,Bakery,3000.0,5,Cafes,Rated,4.8,Luxury,High,Multi-Cuisine,Low
+KFC,0,1,2719,JP Nagar,Casual Dining,800.0,2,Cafes,Rated,2.8,Mid,Low,Single/Double,High
+Resto_54,1,1,1386,MG Road,Fine Dining,2500.0,1,Buffet,Rated,4.8,Luxury,High,Single/Double,Medium
+Resto_996,1,0,887,,Quick Service Restaurant,400.0,5,Drinks & nightlife,Rated,2.6,Budget,Low,Multi-Cuisine,Low
+Resto_461,1,0,495,Koramangala,Cafe,2000.0,2,Delivery,Rated,2.7,Premium,Low,Single/Double,Low
+KFC,1,0,2061,Whitefield,Cafe,1000.0,1,Cafes,Rated,2.3,Mid,Low,Single/Double,High
+Leon Grill,0,1,2873,HSR Layout,Cafe,2000.0,1,Buffet,Rated,2.0,Premium,Low,Single/Double,High
+Onesta,1,1,396,Koramangala,Quick Service Restaurant,1500.0,1,Dine-out,Rated,2.6,Premium,Low,Single/Double,Low
+Resto_294,0,0,1329,JP Nagar,Bakery,2500.0,4,Cafes,Rated,3.6,Luxury,Medium,Multi-Cuisine,Medium
+Resto_524,1,1,656,JP Nagar,Bakery,400.0,3,Delivery,Rated,4.1,Budget,High,Multi-Cuisine,Low
+Empire Restaurant,1,1,2617,JP Nagar,Bar,800.0,1,Cafes,Rated,3.1,Mid,Medium,Single/Double,High
+Nandhana Palace,1,1,1760,MG Road,Pub,600.0,5,Cafes,Rated,2.4,Mid,Low,Multi-Cuisine,Medium
+Resto_967,0,0,601,JP Nagar,Pub,200.0,1,Dine-out,Rated,3.6,Budget,Medium,Single/Double,Low
+Resto_568,0,1,182,Indiranagar,Pub,600.0,3,Dine-out,Rated,,Mid,,Multi-Cuisine,Low
+Nandhana Palace,1,0,2565,JP Nagar,Bar,800.0,3,Buffet,Rated,2.1,Mid,Low,Multi-Cuisine,High
+Resto_972,1,0,2406,Whitefield,Bar,2000.0,5,Pubs and bars,Rated,2.4,Premium,Low,Multi-Cuisine,High
+Pizza Hut,0,0,2552,,Cafe,3000.0,5,Delivery,Rated,3.7,Luxury,Medium,Multi-Cuisine,High
+McDonald's,1,1,2938,MG Road,Fine Dining,1000.0,5,Pubs and bars,Rated,3.1,Mid,Medium,Multi-Cuisine,High
+Resto_520,1,1,2139,Koramangala,Bakery,3000.0,5,Drinks & nightlife,NEW,,Luxury,,Multi-Cuisine,High
+Resto_714,0,1,435,Marathahalli,Bar,400.0,1,Dine-out,Rated,4.0,Budget,Medium,Single/Double,Low
+Resto_894,1,1,621,MG Road,Pub,200.0,5,Dine-out,Rated,2.6,Budget,Low,Multi-Cuisine,Low
+Resto_733,0,1,1002,Whitefield,Quick Service Restaurant,1000.0,3,Dine-out,Rated,4.1,Mid,High,Multi-Cuisine,Medium
+Empire Restaurant,1,0,2312,HSR Layout,Casual Dining,3000.0,5,Buffet,Rated,2.4,Luxury,Low,Multi-Cuisine,High
+Resto_592,0,1,2760,MG Road,Quick Service Restaurant,3000.0,5,Cafes,Rated,2.9,Luxury,Low,Multi-Cuisine,High
+Resto_122,0,0,547,Marathahalli,Cafe,2500.0,4,Pubs and bars,Rated,2.6,Luxury,Low,Multi-Cuisine,Low
+Pizza Hut,1,1,641,Koramangala,Bakery,800.0,4,Delivery,Rated,3.6,Mid,Medium,Multi-Cuisine,Low
+Nandhana Palace,1,0,656,HSR Layout,Bakery,3000.0,2,Dine-out,Rated,3.4,Luxury,Medium,Single/Double,Low
+Pizza Hut,1,0,339,Jayanagar,Bakery,800.0,5,Buffet,Rated,3.3,Mid,Medium,Multi-Cuisine,Low
+McDonald's,0,0,2650,Indiranagar,Quick Service Restaurant,800.0,5,Pubs and bars,Rated,3.8,Mid,Medium,Multi-Cuisine,High
+McDonald's,1,0,591,MG Road,Casual Dining,200.0,5,Cafes,Rated,,Budget,,Multi-Cuisine,Low
+Leon Grill,1,1,579,Marathahalli,Fine Dining,3000.0,1,Dine-out,Rated,,Luxury,,Single/Double,Low
+Resto_413,1,0,462,JP Nagar,Pub,600.0,4,Delivery,Rated,4.0,Mid,Medium,Multi-Cuisine,Low
+Resto_259,0,0,2312,JP Nagar,Pub,2500.0,3,Drinks & nightlife,Rated,3.6,Luxury,Medium,Multi-Cuisine,High
+Burger King,1,1,1697,Jayanagar,Pub,1500.0,4,Drinks & nightlife,Rated,4.7,Premium,High,Multi-Cuisine,Medium
+Onesta,0,0,260,Marathahalli,Bakery,3000.0,5,Pubs and bars,Rated,4.8,Luxury,High,Multi-Cuisine,Low
+Onesta,1,1,339,JP Nagar,Pub,400.0,2,Delivery,Rated,2.9,Budget,Low,Single/Double,Low
+Leon Grill,0,1,481,Indiranagar,Bakery,200.0,2,Drinks & nightlife,Rated,3.5,Budget,Medium,Single/Double,Low
+McDonald's,1,1,1122,Indiranagar,Casual Dining,2000.0,2,Pubs and bars,Rated,3.3,Premium,Medium,Single/Double,Medium
+Resto_655,0,1,1424,Koramangala,Pub,1200.0,3,Pubs and bars,Rated,2.1,Premium,Low,Multi-Cuisine,Medium
+Resto_127,0,1,2969,Indiranagar,Casual Dining,400.0,4,Buffet,Rated,4.7,Budget,High,Multi-Cuisine,High
+Onesta,0,1,1102,JP Nagar,Quick Service Restaurant,3000.0,4,Delivery,Rated,3.0,Luxury,Low,Multi-Cuisine,Medium
+Resto_140,1,1,1631,Indiranagar,Quick Service Restaurant,3000.0,2,Cafes,Rated,4.1,Luxury,High,Single/Double,Medium
+Burger King,0,0,676,Marathahalli,Bakery,400.0,5,Delivery,Rated,3.7,Budget,Medium,Multi-Cuisine,Low
+Empire Restaurant,1,0,1352,JP Nagar,Fine Dining,2500.0,1,Cafes,Rated,4.8,Luxury,High,Single/Double,Medium
+Burger King,0,0,904,Indiranagar,Casual Dining,2000.0,2,Buffet,Rated,,Premium,,Single/Double,Low
+Pizza Hut,1,0,2315,JP Nagar,Casual Dining,200.0,4,Dine-out,Rated,4.8,Budget,High,Multi-Cuisine,High
+KFC,1,0,2803,JP Nagar,Cafe,600.0,5,Buffet,Rated,2.8,Mid,Low,Multi-Cuisine,High
+Resto_859,0,1,2800,Jayanagar,Pub,2000.0,1,Drinks & nightlife,Rated,2.3,Premium,Low,Single/Double,High
+Resto_487,1,0,1847,Marathahalli,Bakery,1500.0,4,Drinks & nightlife,Rated,3.0,Premium,Low,Multi-Cuisine,Medium
+Resto_785,0,1,2893,Jayanagar,Casual Dining,1000.0,3,Pubs and bars,Rated,3.4,Mid,Medium,Multi-Cuisine,High
+Resto_263,1,1,1130,MG Road,Quick Service Restaurant,400.0,4,Drinks & nightlife,Rated,2.3,Budget,Low,Multi-Cuisine,Medium
+Resto_369,0,1,1965,Whitefield,Cafe,600.0,4,Drinks & nightlife,Rated,2.3,Mid,Low,Multi-Cuisine,High
+Burger King,1,0,604,Marathahalli,Fine Dining,1200.0,4,Drinks & nightlife,Rated,4.6,Premium,High,Multi-Cuisine,Low
+Onesta,1,0,245,Koramangala,Pub,200.0,2,Buffet,Rated,,Budget,,Single/Double,Low
+Leon Grill,1,1,2543,Jayanagar,Bar,1000.0,3,Dine-out,Rated,2.7,Mid,Low,Multi-Cuisine,High
+Resto_56,1,0,1000,MG Road,Pub,400.0,2,Cafes,Rated,3.2,Budget,Medium,Single/Double,Medium
+Leon Grill,0,1,2634,JP Nagar,Fine Dining,800.0,5,Pubs and bars,Rated,4.2,Mid,High,Multi-Cuisine,High
+Resto_546,1,0,1552,Jayanagar,Quick Service Restaurant,800.0,1,Drinks & nightlife,Rated,3.2,Mid,Medium,Single/Double,Medium
+Leon Grill,0,1,1882,JP Nagar,Pub,1200.0,3,Buffet,NEW,,Premium,,Multi-Cuisine,High
+Resto_690,0,1,837,JP Nagar,Pub,600.0,5,Drinks & nightlife,Rated,3.5,Mid,Medium,Multi-Cuisine,Low
+Resto_740,1,0,880,Marathahalli,Quick Service Restaurant,800.0,5,Drinks & nightlife,Rated,3.6,Mid,Medium,Multi-Cuisine,Low
+Onesta,0,0,320,HSR Layout,Cafe,2000.0,3,Buffet,Rated,2.9,Premium,Low,Multi-Cuisine,Low
+Resto_987,0,0,146,Marathahalli,Casual Dining,2000.0,3,Delivery,Rated,3.5,Premium,Medium,Multi-Cuisine,Low
+Resto_348,1,0,278,Koramangala,Bakery,400.0,1,Pubs and bars,Rated,4.0,Budget,Medium,Single/Double,Low
+Leon Grill,0,1,1686,HSR Layout,Quick Service Restaurant,200.0,2,Cafes,Rated,4.7,Budget,High,Single/Double,Medium
+Onesta,1,1,1366,HSR Layout,Quick Service Restaurant,1200.0,1,Drinks & nightlife,Rated,4.4,Premium,High,Single/Double,Medium
+KFC,0,0,255,Jayanagar,Pub,2000.0,2,Cafes,Rated,4.1,Premium,High,Single/Double,Low
+Resto_286,1,1,2829,Marathahalli,Fine Dining,2000.0,5,Delivery,Rated,3.7,Premium,Medium,Multi-Cuisine,High
+Resto_827,1,0,2710,Jayanagar,Cafe,2000.0,5,Delivery,Rated,3.3,Premium,Medium,Multi-Cuisine,High
+Nandhana Palace,1,1,1728,Jayanagar,Quick Service Restaurant,2500.0,4,Dine-out,Rated,3.3,Luxury,Medium,Multi-Cuisine,Medium
+McDonald's,0,0,1741,MG Road,Quick Service Restaurant,2000.0,1,Drinks & nightlife,Rated,4.3,Premium,High,Single/Double,Medium
+Resto_322,0,1,2520,MG Road,Bakery,1200.0,1,Pubs and bars,Rated,2.6,Premium,Low,Single/Double,High
+Resto_591,0,0,658,MG Road,Quick Service Restaurant,3000.0,5,Delivery,Rated,3.6,Luxury,Medium,Multi-Cuisine,Low
+Empire Restaurant,1,1,2521,Marathahalli,Cafe,3000.0,2,Pubs and bars,Rated,2.8,Luxury,Low,Single/Double,High
+Resto_115,0,0,1555,MG Road,Bar,1000.0,3,Cafes,Rated,4.0,Mid,Medium,Multi-Cuisine,Medium
+Onesta,0,1,180,Indiranagar,Quick Service Restaurant,3000.0,4,Dine-out,Rated,,Luxury,,Multi-Cuisine,Low
+Burger King,0,0,1736,Jayanagar,Pub,3000.0,2,Cafes,Rated,2.6,Luxury,Low,Single/Double,Medium
+Resto_47,1,0,1139,Jayanagar,Pub,1500.0,4,Drinks & nightlife,Rated,3.3,Premium,Medium,Multi-Cuisine,Medium
+McDonald's,1,0,867,Marathahalli,Quick Service Restaurant,3000.0,3,Delivery,Rated,3.2,Luxury,Medium,Multi-Cuisine,Low
+Resto_641,1,1,435,Marathahalli,Fine Dining,600.0,4,Delivery,NEW,,Mid,,Multi-Cuisine,Low
+Empire Restaurant,0,1,617,Koramangala,Bakery,400.0,1,Dine-out,Rated,3.4,Budget,Medium,Single/Double,Low
+McDonald's,0,0,1870,Koramangala,Casual Dining,1000.0,1,Drinks & nightlife,Rated,3.0,Mid,Low,Single/Double,High
+Resto_626,0,0,716,Whitefield,Fine Dining,1000.0,3,Buffet,Rated,4.5,Mid,High,Multi-Cuisine,Low
+Burger King,0,0,500,Whitefield,Bakery,200.0,4,Dine-out,Rated,3.3,Budget,Medium,Multi-Cuisine,Low
+Nandhana Palace,1,1,696,MG Road,Bar,2500.0,4,Delivery,Rated,2.6,Luxury,Low,Multi-Cuisine,Low
+Leon Grill,0,0,1652,Koramangala,Cafe,200.0,2,Drinks & nightlife,Rated,2.5,Budget,Low,Single/Double,Medium
+Burger King,0,0,656,Whitefield,Pub,1500.0,1,Pubs and bars,Rated,4.4,Premium,High,Single/Double,Low
+McDonald's,0,1,1076,Koramangala,Pub,2500.0,1,Cafes,Rated,3.5,Luxury,Medium,Single/Double,Medium
+Nandhana Palace,1,1,1195,JP Nagar,Fine Dining,600.0,1,Drinks & nightlife,Rated,4.4,Mid,High,Single/Double,Medium
+Onesta,1,1,2798,Jayanagar,Pub,600.0,3,Buffet,Rated,2.3,Mid,Low,Multi-Cuisine,High
+Resto_945,1,1,1952,Whitefield,Bakery,2500.0,5,Cafes,Rated,3.7,Luxury,Medium,Multi-Cuisine,High
+Resto_146,1,0,1349,Marathahalli,Quick Service Restaurant,3000.0,4,Drinks & nightlife,Rated,3.8,Luxury,Medium,Multi-Cuisine,Medium
+Resto_581,1,0,1460,Whitefield,Bakery,600.0,5,Cafes,Rated,,Mid,,Multi-Cuisine,Medium
+Onesta,1,0,586,Koramangala,Cafe,2000.0,4,Dine-out,Rated,2.6,Premium,Low,Multi-Cuisine,Low
+Pizza Hut,0,0,357,Whitefield,Fine Dining,600.0,3,Buffet,NEW,,Mid,,Multi-Cuisine,Low
+Empire Restaurant,1,0,1366,Jayanagar,Fine Dining,2500.0,3,Buffet,Rated,2.1,Luxury,Low,Multi-Cuisine,Medium
+Leon Grill,1,0,207,Jayanagar,Pub,1500.0,4,Drinks & nightlife,Rated,4.7,Premium,High,Multi-Cuisine,Low
+Resto_735,0,0,866,Whitefield,Cafe,2500.0,5,Pubs and bars,Rated,2.1,Luxury,Low,Multi-Cuisine,Low
+Empire Restaurant,0,0,1683,HSR Layout,Bar,1000.0,5,Pubs and bars,Rated,3.8,Mid,Medium,Multi-Cuisine,Medium
+KFC,0,1,2340,Jayanagar,Bar,600.0,3,Buffet,Rated,4.6,Mid,High,Multi-Cuisine,High
+Empire Restaurant,1,0,362,Koramangala,Bakery,1200.0,2,Dine-out,Rated,4.6,Premium,High,Single/Double,Low
+Pizza Hut,1,0,2972,Marathahalli,Quick Service Restaurant,1000.0,3,Cafes,NEW,,Mid,,Multi-Cuisine,High
+Resto_704,0,0,816,Jayanagar,Quick Service Restaurant,2000.0,3,Pubs and bars,Rated,2.5,Premium,Low,Multi-Cuisine,Low
+McDonald's,1,0,2759,JP Nagar,Casual Dining,3000.0,5,Pubs and bars,Rated,2.3,Luxury,Low,Multi-Cuisine,High
+Onesta,1,1,2302,Whitefield,Cafe,3000.0,1,Pubs and bars,Rated,2.8,Luxury,Low,Single/Double,High
+Onesta,1,1,2195,,Fine Dining,1000.0,5,Dine-out,Rated,3.4,Mid,Medium,Multi-Cuisine,High
+Pizza Hut,0,1,2201,Jayanagar,Bakery,600.0,4,Buffet,NEW,,Mid,,Multi-Cuisine,High
+Resto_163,0,1,1807,Marathahalli,Casual Dining,1000.0,4,Delivery,Rated,4.5,Mid,High,Multi-Cuisine,Medium
+Resto_516,0,0,2183,MG Road,Pub,3000.0,3,Drinks & nightlife,Rated,3.5,Luxury,Medium,Multi-Cuisine,High
+Resto_76,1,0,173,MG Road,Casual Dining,1500.0,4,Delivery,NEW,,Premium,,Multi-Cuisine,Low
+Resto_805,1,1,14,Koramangala,Bar,200.0,4,Pubs and bars,Rated,,Budget,,Multi-Cuisine,Low
+Resto_644,1,1,2238,Indiranagar,Quick Service Restaurant,800.0,2,Drinks & nightlife,Rated,3.2,Mid,Medium,Single/Double,High
+Resto_103,0,1,382,Jayanagar,Pub,200.0,5,Delivery,Rated,3.8,Budget,Medium,Multi-Cuisine,Low
+Resto_98,1,1,1585,Indiranagar,Quick Service Restaurant,2000.0,3,Cafes,Rated,3.4,Premium,Medium,Multi-Cuisine,Medium
+Resto_272,0,1,2117,JP Nagar,Bar,400.0,4,Drinks & nightlife,Rated,4.5,Budget,High,Multi-Cuisine,High
+Resto_508,1,0,97,HSR Layout,Bar,2500.0,3,Buffet,Rated,2.8,Luxury,Low,Multi-Cuisine,Low
+Resto_434,0,0,2745,Marathahalli,Pub,600.0,3,Cafes,Rated,3.3,Mid,Medium,Multi-Cuisine,High
+Resto_763,0,0,2419,Whitefield,Bar,1200.0,2,Pubs and bars,Rated,3.3,Premium,Medium,Single/Double,High
+Resto_110,0,1,561,JP Nagar,Bar,2500.0,4,Cafes,Rated,,Luxury,,Multi-Cuisine,Low
+Resto_482,1,0,1386,HSR Layout,Quick Service Restaurant,600.0,4,Delivery,Rated,4.6,Mid,High,Multi-Cuisine,Medium
+Leon Grill,0,0,2014,Marathahalli,Quick Service Restaurant,1000.0,1,Dine-out,Rated,2.0,Mid,Low,Single/Double,High
+Resto_603,1,1,1404,JP Nagar,Bakery,1000.0,5,Buffet,Rated,,Mid,,Multi-Cuisine,Medium
+Pizza Hut,0,0,630,Whitefield,Quick Service Restaurant,2000.0,4,Delivery,Rated,4.3,Premium,High,Multi-Cuisine,Low
+McDonald's,0,0,182,Marathahalli,Casual Dining,1500.0,1,Cafes,Rated,2.6,Premium,Low,Single/Double,Low
+Pizza Hut,1,0,261,Indiranagar,Casual Dining,800.0,4,Delivery,Rated,4.4,Mid,High,Multi-Cuisine,Low
+Resto_138,1,0,2677,Koramangala,Casual Dining,200.0,4,Cafes,Rated,4.5,Budget,High,Multi-Cuisine,High
+Resto_299,0,0,368,HSR Layout,Bakery,1200.0,3,Drinks & nightlife,Rated,3.7,Premium,Medium,Multi-Cuisine,Low
+Empire Restaurant,1,1,1106,Jayanagar,Casual Dining,400.0,4,Drinks & nightlife,Rated,4.3,Budget,High,Multi-Cuisine,Medium
+Onesta,0,0,1736,MG Road,Cafe,2000.0,5,Delivery,Rated,4.3,Premium,High,Multi-Cuisine,Medium
+Resto_864,1,0,2282,Whitefield,Bakery,3000.0,1,Dine-out,Rated,3.6,Luxury,Medium,Single/Double,High
+KFC,0,0,373,Whitefield,Fine Dining,600.0,4,Cafes,Rated,3.7,Mid,Medium,Multi-Cuisine,Low
+Resto_801,1,1,520,Koramangala,Bakery,1500.0,4,Cafes,Rated,3.4,Premium,Medium,Multi-Cuisine,Low
+Nandhana Palace,0,1,145,Marathahalli,Pub,2000.0,2,Delivery,Rated,2.1,Premium,Low,Single/Double,Low
+Pizza Hut,0,1,1218,HSR Layout,Bar,1500.0,2,Cafes,Rated,4.2,Premium,High,Single/Double,Medium
+Resto_353,1,0,2111,Marathahalli,Bakery,1500.0,4,Buffet,Rated,3.7,Premium,Medium,Multi-Cuisine,High
+Resto_553,0,1,422,Jayanagar,Cafe,200.0,5,Cafes,Rated,4.3,Budget,High,Multi-Cuisine,Low
+Onesta,1,0,2062,HSR Layout,Bar,3000.0,2,Drinks & nightlife,Rated,2.1,Luxury,Low,Single/Double,High
+Resto_378,1,0,1836,Jayanagar,Pub,2000.0,3,Dine-out,Rated,2.4,Premium,Low,Multi-Cuisine,Medium
+Leon Grill,1,1,963,Marathahalli,Pub,1200.0,5,Dine-out,Rated,2.3,Premium,Low,Multi-Cuisine,Medium
+Empire Restaurant,1,0,2703,JP Nagar,Bar,1000.0,1,Cafes,Rated,3.9,Mid,Medium,Single/Double,High
+McDonald's,1,0,2636,Indiranagar,Bar,400.0,3,Dine-out,Rated,3.5,Budget,Medium,Multi-Cuisine,High
+Resto_164,1,1,2864,HSR Layout,Bakery,200.0,1,Buffet,Rated,2.9,Budget,Low,Single/Double,High
+Onesta,0,1,607,Indiranagar,Cafe,1500.0,3,Cafes,Rated,2.9,Premium,Low,Multi-Cuisine,Low
+Burger King,0,0,225,Indiranagar,Bar,800.0,4,Delivery,NEW,,Mid,,Multi-Cuisine,Low
+Onesta,1,1,1484,Marathahalli,Pub,3000.0,5,Drinks & nightlife,Rated,4.9,Luxury,High,Multi-Cuisine,Medium
+Resto_499,0,1,2745,Marathahalli,Bakery,2000.0,4,Dine-out,Rated,2.4,Premium,Low,Multi-Cuisine,High
+Resto_637,1,1,985,Jayanagar,Pub,400.0,5,Pubs and bars,Rated,4.2,Budget,High,Multi-Cuisine,Medium
+Resto_800,1,0,2199,JP Nagar,Cafe,1000.0,3,Delivery,NEW,,Mid,,Multi-Cuisine,High
+Resto_58,0,1,436,HSR Layout,Bakery,1500.0,5,Drinks & nightlife,Rated,4.5,Premium,High,Multi-Cuisine,Low
+Empire Restaurant,0,1,1927,Koramangala,Bakery,800.0,5,Dine-out,Rated,,Mid,,Multi-Cuisine,High
+Resto_940,1,0,1823,Whitefield,Quick Service Restaurant,800.0,3,Delivery,Rated,3.8,Mid,Medium,Multi-Cuisine,Medium
+Leon Grill,0,0,930,Marathahalli,Quick Service Restaurant,800.0,4,Dine-out,Rated,2.0,Mid,Low,Multi-Cuisine,Low
+Empire Restaurant,0,0,2448,MG Road,Bar,3000.0,5,Buffet,Rated,2.5,Luxury,Low,Multi-Cuisine,High
+Nandhana Palace,0,0,2310,Indiranagar,Casual Dining,2500.0,5,Delivery,NEW,,Luxury,,Multi-Cuisine,High
+Leon Grill,0,0,1929,Indiranagar,Casual Dining,200.0,5,Pubs and bars,Rated,4.0,Budget,Medium,Multi-Cuisine,High
+KFC,0,1,952,Jayanagar,Bar,1200.0,2,Buffet,Rated,,Premium,,Single/Double,Medium
+Leon Grill,1,1,967,HSR Layout,Bakery,600.0,1,Cafes,Rated,2.2,Mid,Low,Single/Double,Medium
+McDonald's,0,1,967,Koramangala,Fine Dining,1000.0,1,Pubs and bars,Rated,3.0,Mid,Low,Single/Double,Medium
+Empire Restaurant,1,0,7,Koramangala,Casual Dining,3000.0,3,Dine-out,NEW,,Luxury,,Multi-Cuisine,Low
+Nandhana Palace,1,0,391,JP Nagar,Fine Dining,200.0,5,Drinks & nightlife,Rated,4.3,Budget,High,Multi-Cuisine,Low
+McDonald's,1,0,583,Jayanagar,Cafe,800.0,2,Pubs and bars,Rated,4.5,Mid,High,Single/Double,Low
+Onesta,1,0,2309,Koramangala,Pub,200.0,4,Cafes,Rated,3.2,Budget,Medium,Multi-Cuisine,High
+McDonald's,1,1,650,Indiranagar,Pub,2000.0,5,Drinks & nightlife,NEW,,Premium,,Multi-Cuisine,Low
+KFC,0,0,2498,Marathahalli,Cafe,1000.0,1,Drinks & nightlife,Rated,3.6,Mid,Medium,Single/Double,High
+Resto_233,0,1,2301,HSR Layout,Fine Dining,200.0,5,Pubs and bars,Rated,4.0,Budget,Medium,Multi-Cuisine,High
+Leon Grill,0,1,2627,Jayanagar,Pub,1000.0,1,Drinks & nightlife,Rated,2.1,Mid,Low,Single/Double,High
+Empire Restaurant,0,0,653,Indiranagar,Casual Dining,1200.0,3,Drinks & nightlife,Rated,3.6,Premium,Medium,Multi-Cuisine,Low
+Pizza Hut,0,1,2466,MG Road,Casual Dining,1500.0,4,Cafes,Rated,3.6,Premium,Medium,Multi-Cuisine,High
+Resto_154,0,1,2528,Jayanagar,Bar,1200.0,3,Dine-out,Rated,4.5,Premium,High,Multi-Cuisine,High
+Resto_665,1,0,1838,MG Road,Cafe,3000.0,5,Drinks & nightlife,Rated,3.8,Luxury,Medium,Multi-Cuisine,Medium
+McDonald's,1,0,128,Whitefield,Bakery,1500.0,2,Dine-out,Rated,2.2,Premium,Low,Single/Double,Low
+Onesta,0,0,2528,HSR Layout,Bar,1200.0,5,Buffet,Rated,3.3,Premium,Medium,Multi-Cuisine,High
+Resto_442,1,1,2772,Jayanagar,Cafe,3000.0,5,Drinks & nightlife,Rated,2.8,Luxury,Low,Multi-Cuisine,High
+Onesta,1,0,2415,Koramangala,Cafe,200.0,2,Buffet,Rated,2.1,Budget,Low,Single/Double,High
+Leon Grill,1,1,1870,Koramangala,Pub,3000.0,5,Dine-out,Rated,3.2,Luxury,Medium,Multi-Cuisine,High
+Burger King,0,1,1037,JP Nagar,Quick Service Restaurant,2000.0,5,Delivery,Rated,4.1,Premium,High,Multi-Cuisine,Medium
+Nandhana Palace,0,0,2235,Whitefield,Fine Dining,1200.0,4,Delivery,Rated,4.1,Premium,High,Multi-Cuisine,High
+Resto_387,1,1,2805,Whitefield,Quick Service Restaurant,600.0,3,Drinks & nightlife,Rated,4.5,Mid,High,Multi-Cuisine,High
+Resto_30,1,1,1669,JP Nagar,Pub,1500.0,4,Cafes,NEW,,Premium,,Multi-Cuisine,Medium
+McDonald's,0,0,2152,Marathahalli,Fine Dining,3000.0,4,Dine-out,Rated,4.1,Luxury,High,Multi-Cuisine,High
+Resto_203,0,1,2329,Koramangala,Cafe,800.0,2,Pubs and bars,Rated,3.5,Mid,Medium,Single/Double,High
+Resto_711,1,0,870,Marathahalli,Fine Dining,600.0,4,Drinks & nightlife,Rated,3.1,Mid,Medium,Multi-Cuisine,Low
+Resto_627,0,0,2043,Jayanagar,Bakery,3000.0,2,Cafes,Rated,4.8,Luxury,High,Single/Double,High
+Resto_687,0,1,2021,Whitefield,Bakery,1200.0,3,Drinks & nightlife,NEW,,Premium,,Multi-Cuisine,High
+Resto_391,1,0,1036,Koramangala,Casual Dining,3000.0,3,Pubs and bars,Rated,,Luxury,,Multi-Cuisine,Medium
+Empire Restaurant,1,0,1164,Jayanagar,Bakery,1200.0,5,Cafes,Rated,2.5,Premium,Low,Multi-Cuisine,Medium
+McDonald's,0,1,2953,JP Nagar,Quick Service Restaurant,200.0,5,Drinks & nightlife,Rated,4.3,Budget,High,Multi-Cuisine,High
+Resto_394,1,0,1287,Indiranagar,Bakery,600.0,1,Buffet,Rated,,Mid,,Single/Double,Medium
+Resto_125,1,1,1933,Koramangala,Quick Service Restaurant,1500.0,4,Delivery,Rated,2.2,Premium,Low,Multi-Cuisine,High
+Nandhana Palace,0,1,350,Koramangala,Casual Dining,2000.0,4,Delivery,Rated,3.7,Premium,Medium,Multi-Cuisine,Low
+Leon Grill,1,1,223,MG Road,Quick Service Restaurant,400.0,2,Buffet,Rated,4.4,Budget,High,Single/Double,Low
+Burger King,1,0,1460,Marathahalli,Bakery,400.0,4,Dine-out,Rated,,Budget,,Multi-Cuisine,Medium
+Resto_753,1,0,820,JP Nagar,Fine Dining,600.0,5,Dine-out,Rated,3.9,Mid,Medium,Multi-Cuisine,Low
+McDonald's,1,0,2111,Indiranagar,Fine Dining,2000.0,1,Buffet,Rated,4.5,Premium,High,Single/Double,High
+Leon Grill,0,1,2570,Whitefield,Quick Service Restaurant,3000.0,5,Drinks & nightlife,Rated,2.0,Luxury,Low,Multi-Cuisine,High
+Resto_908,0,0,2508,HSR Layout,Bakery,3000.0,1,Drinks & nightlife,Rated,4.9,Luxury,High,Single/Double,High
+Resto_147,0,0,2011,HSR Layout,Quick Service Restaurant,3000.0,4,Pubs and bars,Rated,4.0,Luxury,Medium,Multi-Cuisine,High
+Resto_922,0,0,2420,HSR Layout,Casual Dining,200.0,3,Pubs and bars,Rated,2.8,Budget,Low,Multi-Cuisine,High
+Resto_192,0,1,1794,MG Road,Cafe,1500.0,4,Dine-out,Rated,2.1,Premium,Low,Multi-Cuisine,Medium
+Empire Restaurant,1,1,2897,Indiranagar,Cafe,600.0,2,Dine-out,Rated,4.4,Mid,High,Single/Double,High
+Onesta,0,1,1090,Whitefield,Fine Dining,800.0,4,Cafes,Rated,2.6,Mid,Low,Multi-Cuisine,Medium
+Onesta,1,1,1206,Marathahalli,Cafe,800.0,1,Cafes,Rated,3.2,Mid,Medium,Single/Double,Medium
+Burger King,1,0,2167,Whitefield,Pub,2500.0,1,Drinks & nightlife,Rated,4.9,Luxury,High,Single/Double,High
+Onesta,1,1,98,Jayanagar,Casual Dining,1500.0,2,Cafes,Rated,4.4,Premium,High,Single/Double,Low
+Empire Restaurant,0,0,2655,MG Road,Bakery,3000.0,1,Pubs and bars,Rated,2.8,Luxury,Low,Single/Double,High
+Resto_289,0,1,1491,HSR Layout,Quick Service Restaurant,1500.0,1,Buffet,Rated,3.8,Premium,Medium,Single/Double,Medium
+Leon Grill,0,0,1630,,Bar,1000.0,4,Delivery,Rated,3.0,Mid,Low,Multi-Cuisine,Medium
+Pizza Hut,0,1,1664,HSR Layout,Cafe,1000.0,4,Cafes,NEW,,Mid,,Multi-Cuisine,Medium
+Nandhana Palace,1,1,696,,Bar,2500.0,4,Delivery,Rated,2.6,Luxury,Low,Multi-Cuisine,Low
+Resto_671,0,1,1179,Whitefield,Bakery,3000.0,4,Dine-out,Rated,2.5,Luxury,Low,Multi-Cuisine,Medium
+Nandhana Palace,0,1,2063,Koramangala,Cafe,200.0,5,Cafes,Rated,3.5,Budget,Medium,Multi-Cuisine,High
+Resto_74,1,1,1989,Marathahalli,Bakery,1200.0,3,Buffet,Rated,3.9,Premium,Medium,Multi-Cuisine,High
+Leon Grill,0,1,1374,Indiranagar,Casual Dining,1200.0,3,Buffet,Rated,3.7,Premium,Medium,Multi-Cuisine,Medium
+Resto_22,1,1,791,MG Road,Quick Service Restaurant,2500.0,3,Delivery,Rated,,Luxury,,Multi-Cuisine,Low
+Leon Grill,1,0,949,Indiranagar,Pub,600.0,1,Dine-out,Rated,3.5,Mid,Medium,Single/Double,Low
+Resto_171,1,0,977,Koramangala,Cafe,400.0,1,Pubs and bars,Rated,4.1,Budget,High,Single/Double,Medium
+Resto_155,1,0,1571,MG Road,Cafe,1000.0,4,Buffet,Rated,2.4,Mid,Low,Multi-Cuisine,Medium
+Leon Grill,0,1,1356,HSR Layout,Cafe,1000.0,4,Cafes,NEW,,Mid,,Multi-Cuisine,Medium
+Nandhana Palace,1,0,507,Koramangala,Bar,1000.0,1,Drinks & nightlife,Rated,3.5,Mid,Medium,Single/Double,Low
+Onesta,0,1,221,JP Nagar,Quick Service Restaurant,1200.0,2,Delivery,Rated,4.7,Premium,High,Single/Double,Low
+Leon Grill,1,1,2857,JP Nagar,Pub,3000.0,1,Buffet,Rated,4.3,Luxury,High,Single/Double,High
+Resto_29,1,0,2567,HSR Layout,Quick Service Restaurant,1200.0,4,Dine-out,Rated,3.5,Premium,Medium,Multi-Cuisine,High
+Resto_633,1,0,1885,Koramangala,Casual Dining,400.0,1,Buffet,Rated,4.5,Budget,High,Single/Double,High
+Leon Grill,0,0,1630,Jayanagar,Bar,1000.0,4,Delivery,Rated,3.0,Mid,Low,Multi-Cuisine,Medium
+Resto_428,0,0,2433,Koramangala,Quick Service Restaurant,2000.0,1,Delivery,Rated,4.8,Premium,High,Single/Double,High
+Resto_610,1,0,2358,Koramangala,Bakery,2500.0,3,Pubs and bars,Rated,,Luxury,,Multi-Cuisine,High
+Resto_792,1,0,2797,Jayanagar,Pub,600.0,5,Pubs and bars,Rated,2.3,Mid,Low,Multi-Cuisine,High
+Resto_796,1,1,1440,Koramangala,Bar,1200.0,4,Delivery,Rated,3.1,Premium,Medium,Multi-Cuisine,Medium
+Resto_106,0,1,1573,MG Road,Cafe,800.0,2,Cafes,Rated,2.1,Mid,Low,Single/Double,Medium
+KFC,1,1,190,Indiranagar,Fine Dining,3000.0,4,Pubs and bars,Rated,2.7,Luxury,Low,Multi-Cuisine,Low
+Resto_276,0,1,391,Indiranagar,Bakery,400.0,5,Pubs and bars,Rated,3.2,Budget,Medium,Multi-Cuisine,Low
+Resto_293,1,1,432,JP Nagar,Fine Dining,600.0,4,Pubs and bars,Rated,3.6,Mid,Medium,Multi-Cuisine,Low
+Resto_909,0,1,1898,HSR Layout,Quick Service Restaurant,200.0,5,Drinks & nightlife,Rated,4.5,Budget,High,Multi-Cuisine,High
+KFC,0,0,2750,Jayanagar,Casual Dining,2000.0,5,Buffet,Rated,3.5,Premium,Medium,Multi-Cuisine,High
+Leon Grill,0,0,1268,JP Nagar,Bakery,1500.0,5,Delivery,Rated,3.9,Premium,Medium,Multi-Cuisine,Medium
+Burger King,1,1,652,Indiranagar,Bakery,1200.0,5,Cafes,Rated,4.1,Premium,High,Multi-Cuisine,Low
+Pizza Hut,0,1,257,Marathahalli,Quick Service Restaurant,1500.0,1,Pubs and bars,NEW,,Premium,,Single/Double,Low
+McDonald's,1,1,2206,Marathahalli,Pub,1500.0,5,Dine-out,Rated,3.6,Premium,Medium,Multi-Cuisine,High
+Onesta,1,0,331,Marathahalli,Quick Service Restaurant,200.0,2,Buffet,Rated,2.5,Budget,Low,Single/Double,Low
+Resto_356,0,0,1840,Koramangala,Casual Dining,1500.0,3,Pubs and bars,Rated,4.4,Premium,High,Multi-Cuisine,Medium
+Resto_310,1,0,1952,Jayanagar,Pub,2000.0,5,Dine-out,NEW,,Premium,,Multi-Cuisine,High
+Resto_234,1,1,1814,HSR Layout,Fine Dining,800.0,3,Dine-out,Rated,2.6,Mid,Low,Multi-Cuisine,Medium
+Leon Grill,0,0,546,Whitefield,Cafe,1200.0,5,Delivery,Rated,4.5,Premium,High,Multi-Cuisine,Low
+Resto_813,1,0,1923,Whitefield,Fine Dining,2000.0,2,Cafes,Rated,3.6,Premium,Medium,Single/Double,High
+Pizza Hut,1,0,1851,Koramangala,Casual Dining,3000.0,3,Buffet,Rated,2.9,Luxury,Low,Multi-Cuisine,Medium
+Burger King,1,0,2412,Indiranagar,Bakery,800.0,2,Buffet,Rated,3.1,Mid,Medium,Single/Double,High
+Burger King,1,1,2120,Jayanagar,Quick Service Restaurant,800.0,1,Pubs and bars,Rated,3.7,Mid,Medium,Single/Double,High
+Resto_349,1,1,376,Koramangala,Pub,400.0,2,Pubs and bars,Rated,,Budget,,Single/Double,Low
+Leon Grill,0,0,668,Koramangala,Quick Service Restaurant,1000.0,3,Pubs and bars,Rated,2.4,Mid,Low,Multi-Cuisine,Low
+Onesta,0,0,1210,Indiranagar,Cafe,1500.0,1,Pubs and bars,Rated,3.6,Premium,Medium,Single/Double,Medium
+Onesta,0,0,171,Koramangala,Bakery,200.0,2,Cafes,Rated,3.1,Budget,Medium,Single/Double,Low
+Resto_971,0,0,887,Koramangala,Pub,800.0,4,Delivery,Rated,2.2,Mid,Low,Multi-Cuisine,Low
+Resto_628,0,1,2429,Indiranagar,Casual Dining,200.0,4,Drinks & nightlife,Rated,2.6,Budget,Low,Multi-Cuisine,High
+Resto_666,1,0,2359,Marathahalli,Fine Dining,200.0,2,Buffet,Rated,4.9,Budget,High,Single/Double,High
+Burger King,0,0,667,Jayanagar,Pub,600.0,2,Pubs and bars,Rated,3.2,Mid,Medium,Single/Double,Low
+Burger King,0,0,566,Marathahalli,Fine Dining,2500.0,3,Drinks & nightlife,Rated,4.5,Luxury,High,Multi-Cuisine,Low
+McDonald's,1,1,2344,,Fine Dining,2000.0,5,Cafes,Rated,4.3,Premium,High,Multi-Cuisine,High
+McDonald's,0,0,1255,Jayanagar,Bar,1000.0,3,Drinks & nightlife,Rated,3.6,Mid,Medium,Multi-Cuisine,Medium
+Resto_636,0,1,227,Indiranagar,Quick Service Restaurant,2500.0,4,Cafes,Rated,3.3,Luxury,Medium,Multi-Cuisine,Low
+Resto_117,1,0,2790,Jayanagar,Casual Dining,800.0,5,Drinks & nightlife,Rated,3.4,Mid,Medium,Multi-Cuisine,High
+Resto_562,1,1,475,Koramangala,Fine Dining,400.0,3,Cafes,Rated,2.6,Budget,Low,Multi-Cuisine,Low
+Pizza Hut,0,0,1391,Marathahalli,Fine Dining,1000.0,4,Drinks & nightlife,Rated,4.2,Mid,High,Multi-Cuisine,Medium
+Leon Grill,0,1,2260,Whitefield,Pub,2500.0,3,Pubs and bars,NEW,,Luxury,,Multi-Cuisine,High
+Resto_201,1,0,1357,HSR Layout,Casual Dining,1000.0,4,Dine-out,Rated,,Mid,,Multi-Cuisine,Medium
+Pizza Hut,1,0,2568,Whitefield,Fine Dining,1000.0,3,Cafes,Rated,2.1,Mid,Low,Multi-Cuisine,High
+Resto_769,0,0,1725,Marathahalli,Bakery,400.0,3,Pubs and bars,Rated,3.5,Budget,Medium,Multi-Cuisine,Medium
+McDonald's,1,0,2981,Whitefield,Casual Dining,600.0,4,Dine-out,Rated,4.6,Mid,High,Multi-Cuisine,High
+Resto_654,1,0,346,Koramangala,Quick Service Restaurant,1500.0,5,Cafes,Rated,3.1,Premium,Medium,Multi-Cuisine,Low
+Nandhana Palace,0,0,826,Whitefield,Cafe,1200.0,4,Cafes,Rated,3.9,Premium,Medium,Multi-Cuisine,Low
+Resto_377,1,1,718,Jayanagar,Cafe,1200.0,2,Drinks & nightlife,Rated,2.8,Premium,Low,Single/Double,Low
+Resto_817,0,1,2556,Koramangala,Fine Dining,1500.0,5,Drinks & nightlife,Rated,2.1,Premium,Low,Multi-Cuisine,High
+Resto_736,0,0,2655,Jayanagar,Bar,400.0,5,Dine-out,Rated,4.7,Budget,High,Multi-Cuisine,High
+KFC,1,0,2538,MG Road,Cafe,800.0,2,Dine-out,Rated,3.8,Mid,Medium,Single/Double,High
+Leon Grill,0,1,1432,Whitefield,Fine Dining,1500.0,4,Pubs and bars,Rated,2.4,Premium,Low,Multi-Cuisine,Medium
+Empire Restaurant,1,1,1992,Koramangala,Bar,1500.0,5,Buffet,Rated,3.2,Premium,Medium,Multi-Cuisine,High
+Resto_826,0,0,1651,Marathahalli,Bar,1500.0,4,Drinks & nightlife,Rated,3.3,Premium,Medium,Multi-Cuisine,Medium
+Resto_484,0,1,2002,HSR Layout,Fine Dining,3000.0,1,Pubs and bars,Rated,4.8,Luxury,High,Single/Double,High
+Leon Grill,0,1,2783,Koramangala,Quick Service Restaurant,2500.0,3,Pubs and bars,Rated,4.8,Luxury,High,Multi-Cuisine,High
+KFC,1,0,691,Koramangala,Bakery,600.0,5,Pubs and bars,Rated,4.0,Mid,Medium,Multi-Cuisine,Low
+Resto_638,0,1,606,Koramangala,Quick Service Restaurant,1000.0,4,Drinks & nightlife,Rated,4.4,Mid,High,Multi-Cuisine,Low
+Empire Restaurant,0,1,941,MG Road,Fine Dining,1000.0,5,Pubs and bars,Rated,4.0,Mid,Medium,Multi-Cuisine,Low
+Resto_937,1,1,802,HSR Layout,Cafe,200.0,2,Delivery,Rated,4.1,Budget,High,Single/Double,Low
+Resto_657,0,1,1211,JP Nagar,Pub,1000.0,4,Drinks & nightlife,Rated,4.2,Mid,High,Multi-Cuisine,Medium
+Empire Restaurant,0,1,446,Whitefield,Quick Service Restaurant,2500.0,2,Delivery,Rated,3.4,Luxury,Medium,Single/Double,Low
+Nandhana Palace,1,1,2478,Koramangala,Bakery,1000.0,4,Cafes,Rated,4.1,Mid,High,Multi-Cuisine,High
+Nandhana Palace,1,1,463,Marathahalli,Bakery,600.0,5,Dine-out,Rated,4.0,Mid,Medium,Multi-Cuisine,Low
+Resto_956,0,1,2506,Marathahalli,Bar,2500.0,3,Delivery,Rated,4.8,Luxury,High,Multi-Cuisine,High
+Pizza Hut,1,0,1953,MG Road,Quick Service Restaurant,2000.0,2,Pubs and bars,Rated,4.5,Premium,High,Single/Double,High
+KFC,0,1,2362,HSR Layout,Bakery,1500.0,5,Drinks & nightlife,Rated,4.5,Premium,High,Multi-Cuisine,High
+Leon Grill,1,1,1746,Marathahalli,Cafe,200.0,4,Buffet,Rated,3.0,Budget,Low,Multi-Cuisine,Medium
+Nandhana Palace,1,1,1133,Indiranagar,Quick Service Restaurant,800.0,1,Delivery,Rated,3.1,Mid,Medium,Single/Double,Medium
+Resto_452,0,0,254,MG Road,Cafe,2500.0,4,Drinks & nightlife,NEW,,Luxury,,Multi-Cuisine,Low
+Nandhana Palace,0,0,2515,Jayanagar,Bar,3000.0,5,Drinks & nightlife,Rated,3.9,Luxury,Medium,Multi-Cuisine,High
+Leon Grill,1,0,508,Jayanagar,Quick Service Restaurant,800.0,2,Delivery,Rated,4.5,Mid,High,Single/Double,Low
+Nandhana Palace,0,0,1356,Whitefield,Casual Dining,400.0,2,Cafes,Rated,3.2,Budget,Medium,Single/Double,Medium
+KFC,1,1,1043,Indiranagar,Quick Service Restaurant,400.0,5,Dine-out,Rated,3.1,Budget,Medium,Multi-Cuisine,Medium
+McDonald's,0,0,2668,HSR Layout,Quick Service Restaurant,2500.0,5,Pubs and bars,Rated,,Luxury,,Multi-Cuisine,High
+Burger King,1,1,629,,Casual Dining,2500.0,4,Cafes,Rated,2.6,Luxury,Low,Multi-Cuisine,Low
+Onesta,0,1,813,HSR Layout,Pub,2000.0,1,Dine-out,Rated,3.8,Premium,Medium,Single/Double,Low
+Resto_108,1,0,1498,MG Road,Quick Service Restaurant,200.0,1,Buffet,Rated,2.8,Budget,Low,Single/Double,Medium
+Resto_455,0,0,585,Jayanagar,Bar,600.0,5,Delivery,Rated,2.1,Mid,Low,Multi-Cuisine,Low
+Nandhana Palace,0,0,1905,MG Road,Fine Dining,2500.0,4,Delivery,NEW,,Luxury,,Multi-Cuisine,High
+Resto_926,1,0,2966,Indiranagar,Bar,2500.0,3,Pubs and bars,Rated,2.4,Luxury,Low,Multi-Cuisine,High
+Pizza Hut,1,1,2266,Jayanagar,Quick Service Restaurant,800.0,3,Drinks & nightlife,Rated,4.6,Mid,High,Multi-Cuisine,High
+McDonald's,1,1,1730,HSR Layout,Quick Service Restaurant,3000.0,2,Delivery,Rated,4.1,Luxury,High,Single/Double,Medium
+KFC,1,1,2990,MG Road,Quick Service Restaurant,400.0,4,Pubs and bars,Rated,2.4,Budget,Low,Multi-Cuisine,High
+Empire Restaurant,0,1,2771,Indiranagar,Pub,800.0,4,Pubs and bars,Rated,4.1,Mid,High,Multi-Cuisine,High
+Nandhana Palace,0,1,1369,Whitefield,Casual Dining,2500.0,1,Drinks & nightlife,Rated,3.4,Luxury,Medium,Single/Double,Medium
+Empire Restaurant,1,1,2161,Marathahalli,Bar,800.0,2,Cafes,Rated,3.6,Mid,Medium,Single/Double,High
+Resto_332,1,1,1488,MG Road,Cafe,200.0,3,Cafes,Rated,3.8,Budget,Medium,Multi-Cuisine,Medium
+Resto_919,0,0,107,Whitefield,Quick Service Restaurant,2500.0,2,Delivery,Rated,3.2,Luxury,Medium,Single/Double,Low
+Burger King,1,1,336,Marathahalli,Bar,1000.0,1,Drinks & nightlife,Rated,4.3,Mid,High,Single/Double,Low
+Pizza Hut,0,1,1508,HSR Layout,Pub,600.0,5,Delivery,Rated,4.1,Mid,High,Multi-Cuisine,Medium
+Empire Restaurant,1,1,2907,Whitefield,Fine Dining,1000.0,4,Pubs and bars,Rated,4.5,Mid,High,Multi-Cuisine,High
+Onesta,0,1,2761,Marathahalli,Fine Dining,2000.0,1,Dine-out,Rated,,Premium,,Single/Double,High
+Burger King,1,1,1146,Whitefield,Casual Dining,600.0,4,Pubs and bars,Rated,2.6,Mid,Low,Multi-Cuisine,Medium
+Resto_182,1,1,910,Jayanagar,Cafe,400.0,4,Pubs and bars,Rated,,Budget,,Multi-Cuisine,Low
+Nandhana Palace,0,1,729,MG Road,Pub,600.0,3,Drinks & nightlife,Rated,3.8,Mid,Medium,Multi-Cuisine,Low
+Pizza Hut,1,0,1746,,Fine Dining,1000.0,2,Dine-out,Rated,3.2,Mid,Medium,Single/Double,Medium
+Onesta,1,0,1652,MG Road,Bar,1200.0,4,Dine-out,NEW,,Premium,,Multi-Cuisine,Medium
+Resto_528,1,0,1959,HSR Layout,Bakery,600.0,3,Pubs and bars,Rated,4.0,Mid,Medium,Multi-Cuisine,High
+Burger King,0,0,1756,HSR Layout,Pub,800.0,2,Pubs and bars,Rated,2.2,Mid,Low,Single/Double,Medium
+Burger King,1,0,1147,Koramangala,Bakery,1000.0,3,Delivery,Rated,2.6,Mid,Low,Multi-Cuisine,Medium
+Resto_548,0,1,1764,Marathahalli,Cafe,2500.0,1,Cafes,Rated,2.0,Luxury,Low,Single/Double,Medium
+Leon Grill,1,0,1174,Marathahalli,Casual Dining,1000.0,2,Drinks & nightlife,Rated,3.8,Mid,Medium,Single/Double,Medium
+Burger King,0,1,1887,Koramangala,Bakery,1200.0,4,Pubs and bars,Rated,4.3,Premium,High,Multi-Cuisine,High
+Nandhana Palace,1,0,818,Whitefield,Bar,600.0,2,Buffet,Rated,3.9,Mid,Medium,Single/Double,Low
+Empire Restaurant,0,0,1514,MG Road,Quick Service Restaurant,1200.0,1,Dine-out,Rated,4.5,Premium,High,Single/Double,Medium
+Leon Grill,1,1,2808,HSR Layout,Cafe,1500.0,1,Cafes,Rated,,Premium,,Single/Double,High
+Pizza Hut,0,0,965,HSR Layout,Casual Dining,800.0,5,Dine-out,Rated,,Mid,,Multi-Cuisine,Medium
+KFC,0,1,1732,Jayanagar,Fine Dining,2000.0,3,Delivery,NEW,,Premium,,Multi-Cuisine,Medium
+Resto_317,1,1,1036,Koramangala,Bakery,2000.0,4,Cafes,Rated,,Premium,,Multi-Cuisine,Medium
+Resto_703,0,0,2966,HSR Layout,Quick Service Restaurant,200.0,2,Drinks & nightlife,NEW,,Budget,,Single/Double,High
+Nandhana Palace,0,0,782,HSR Layout,Casual Dining,2000.0,5,Cafes,Rated,2.9,Premium,Low,Multi-Cuisine,Low
+Onesta,0,0,30,Marathahalli,Bar,1500.0,2,Delivery,Rated,3.2,Premium,Medium,Single/Double,Low
+Onesta,0,0,973,Marathahalli,Pub,600.0,3,Dine-out,Rated,3.1,Mid,Medium,Multi-Cuisine,Medium
+KFC,1,0,268,Whitefield,Casual Dining,200.0,3,Drinks & nightlife,Rated,4.6,Budget,High,Multi-Cuisine,Low
+Resto_554,1,1,2150,Whitefield,Fine Dining,1500.0,2,Pubs and bars,Rated,3.1,Premium,Medium,Single/Double,High
+Empire Restaurant,1,1,26,MG Road,Cafe,200.0,2,Delivery,Rated,3.9,Budget,Medium,Single/Double,Low
+Resto_189,1,1,297,,Fine Dining,1200.0,4,Pubs and bars,Rated,4.5,Premium,High,Multi-Cuisine,Low
+Burger King,0,0,2684,Koramangala,Bar,3000.0,3,Dine-out,Rated,3.0,Luxury,Low,Multi-Cuisine,High
+Onesta,0,0,1862,Indiranagar,Quick Service Restaurant,2500.0,3,Cafes,Rated,3.6,Luxury,Medium,Multi-Cuisine,Medium
+Empire Restaurant,0,0,2403,JP Nagar,Pub,1500.0,1,Dine-out,Rated,2.5,Premium,Low,Single/Double,High
+KFC,0,0,1816,Whitefield,Quick Service Restaurant,2500.0,5,Cafes,Rated,4.5,Luxury,High,Multi-Cuisine,Medium
+Onesta,0,0,1889,Marathahalli,Pub,1500.0,5,Buffet,Rated,2.7,Premium,Low,Multi-Cuisine,High
+KFC,1,0,1616,Whitefield,Pub,1000.0,4,Pubs and bars,Rated,2.7,Mid,Low,Multi-Cuisine,Medium
+Leon Grill,0,0,1524,Marathahalli,Quick Service Restaurant,1200.0,3,Dine-out,Rated,3.7,Premium,Medium,Multi-Cuisine,Medium
+Nandhana Palace,0,0,2415,Whitefield,Pub,2000.0,2,Pubs and bars,Rated,4.5,Premium,High,Single/Double,High
+KFC,1,1,1699,Indiranagar,Pub,200.0,2,Cafes,Rated,3.0,Budget,Low,Single/Double,Medium
+Resto_290,0,0,2143,Indiranagar,Casual Dining,800.0,2,Delivery,Rated,,Mid,,Single/Double,High
+Resto_927,0,0,2712,HSR Layout,Bakery,200.0,4,Delivery,Rated,3.9,Budget,Medium,Multi-Cuisine,High
+Onesta,0,1,1588,Indiranagar,Cafe,400.0,2,Dine-out,NEW,,Budget,,Single/Double,Medium
+Resto_752,0,1,1859,MG Road,Casual Dining,1500.0,4,Cafes,Rated,3.7,Premium,Medium,Multi-Cuisine,Medium
+KFC,1,1,146,Whitefield,Cafe,400.0,1,Cafes,Rated,,Budget,,Single/Double,Low
+Nandhana Palace,0,1,2236,JP Nagar,Bar,1000.0,2,Delivery,Rated,,Mid,,Single/Double,High
+Leon Grill,0,1,2079,HSR Layout,Pub,1000.0,3,Pubs and bars,Rated,3.3,Mid,Medium,Multi-Cuisine,High
+Resto_448,0,1,840,Marathahalli,Fine Dining,400.0,3,Pubs and bars,Rated,3.3,Budget,Medium,Multi-Cuisine,Low
+Onesta,1,1,1844,MG Road,Cafe,3000.0,2,Pubs and bars,Rated,2.8,Luxury,Low,Single/Double,Medium
+Resto_379,0,0,2349,Jayanagar,Bar,200.0,5,Delivery,Rated,2.8,Budget,Low,Multi-Cuisine,High
+Pizza Hut,0,0,1399,HSR Layout,Bakery,3000.0,5,Cafes,Rated,4.9,Luxury,High,Multi-Cuisine,Medium
+Empire Restaurant,0,0,243,Jayanagar,Cafe,3000.0,5,Delivery,Rated,3.0,Luxury,Low,Multi-Cuisine,Low
+Resto_282,1,1,512,Marathahalli,Fine Dining,400.0,1,Drinks & nightlife,Rated,2.8,Budget,Low,Single/Double,Low
+KFC,1,0,717,Marathahalli,Fine Dining,1000.0,2,Buffet,Rated,4.5,Mid,High,Single/Double,Low
+Burger King,0,0,1995,HSR Layout,Bar,1500.0,1,Buffet,Rated,2.1,Premium,Low,Single/Double,High
+Onesta,1,0,1988,JP Nagar,Quick Service Restaurant,1000.0,4,Buffet,Rated,4.5,Mid,High,Multi-Cuisine,High
+Onesta,1,1,1140,Jayanagar,Casual Dining,1200.0,3,Pubs and bars,Rated,4.8,Premium,High,Multi-Cuisine,Medium
+KFC,0,0,1133,Koramangala,Pub,1500.0,4,Drinks & nightlife,Rated,4.3,Premium,High,Multi-Cuisine,Medium
+Onesta,0,0,999,JP Nagar,Cafe,400.0,3,Drinks & nightlife,Rated,3.7,Budget,Medium,Multi-Cuisine,Medium
+Onesta,1,1,1652,MG Road,Bakery,1200.0,4,Delivery,Rated,3.8,Premium,Medium,Multi-Cuisine,Medium
+McDonald's,1,1,373,Jayanagar,Bakery,1200.0,5,Cafes,Rated,3.8,Premium,Medium,Multi-Cuisine,Low
+Pizza Hut,0,1,1804,Marathahalli,Bar,600.0,3,Delivery,Rated,4.7,Mid,High,Multi-Cuisine,Medium
+Leon Grill,1,0,1191,JP Nagar,Pub,3000.0,4,Delivery,Rated,2.4,Luxury,Low,Multi-Cuisine,Medium
+Empire Restaurant,0,1,683,JP Nagar,Cafe,3000.0,1,Dine-out,Rated,4.9,Luxury,High,Single/Double,Low
+Resto_360,1,0,1994,Indiranagar,Casual Dining,400.0,1,Pubs and bars,Rated,2.0,Budget,Low,Single/Double,High
+Resto_161,1,0,309,Indiranagar,Bakery,3000.0,5,Pubs and bars,Rated,3.1,Luxury,Medium,Multi-Cuisine,Low
+Empire Restaurant,0,1,303,JP Nagar,Cafe,3000.0,4,Cafes,Rated,4.8,Luxury,High,Multi-Cuisine,Low
+Empire Restaurant,0,1,39,Marathahalli,Bar,1500.0,3,Drinks & nightlife,Rated,2.4,Premium,Low,Multi-Cuisine,Low
+Burger King,1,0,2228,Koramangala,Pub,200.0,1,Pubs and bars,Rated,4.9,Budget,High,Single/Double,High
+Pizza Hut,0,1,376,MG Road,Cafe,800.0,2,Cafes,Rated,2.5,Mid,Low,Single/Double,Low
+Empire Restaurant,1,0,837,Whitefield,Cafe,1200.0,2,Dine-out,Rated,2.2,Premium,Low,Single/Double,Low
+McDonald's,1,0,1771,Indiranagar,Bar,2000.0,5,Pubs and bars,Rated,4.3,Premium,High,Multi-Cuisine,Medium
+Pizza Hut,1,0,2753,Jayanagar,Cafe,400.0,4,Pubs and bars,Rated,4.1,Budget,High,Multi-Cuisine,High
+Pizza Hut,1,0,2094,Jayanagar,Bakery,1500.0,2,Drinks & nightlife,Rated,3.9,Premium,Medium,Single/Double,High
+Resto_347,1,1,1768,Whitefield,Quick Service Restaurant,3000.0,3,Buffet,Rated,3.8,Luxury,Medium,Multi-Cuisine,Medium
+Resto_454,0,1,1512,Indiranagar,Pub,1000.0,4,Drinks & nightlife,Rated,4.7,Mid,High,Multi-Cuisine,Medium
+Onesta,1,0,250,Marathahalli,Cafe,600.0,5,Pubs and bars,Rated,4.0,Mid,Medium,Multi-Cuisine,Low
+KFC,1,0,161,Indiranagar,Cafe,1000.0,5,Dine-out,Rated,3.8,Mid,Medium,Multi-Cuisine,Low
+Resto_178,1,1,2870,JP Nagar,Bakery,400.0,1,Buffet,Rated,3.5,Budget,Medium,Single/Double,High
+KFC,0,1,1378,Indiranagar,Fine Dining,1200.0,1,Pubs and bars,Rated,4.4,Premium,High,Single/Double,Medium
+McDonald's,1,0,2695,Whitefield,Fine Dining,1000.0,5,Pubs and bars,Rated,2.6,Mid,Low,Multi-Cuisine,High
+Resto_787,0,1,260,MG Road,Fine Dining,3000.0,2,Delivery,Rated,2.2,Luxury,Low,Single/Double,Low
+Resto_818,0,0,1418,Whitefield,Pub,1000.0,2,Pubs and bars,Rated,2.4,Mid,Low,Single/Double,Medium
+Pizza Hut,0,1,728,JP Nagar,Fine Dining,2500.0,1,Cafes,Rated,3.9,Luxury,Medium,Single/Double,Low
+McDonald's,1,0,2035,Indiranagar,Bar,3000.0,5,Pubs and bars,Rated,3.3,Luxury,Medium,Multi-Cuisine,High
+Resto_604,1,1,888,Koramangala,Quick Service Restaurant,600.0,2,Delivery,Rated,2.3,Mid,Low,Single/Double,Low
+Leon Grill,1,0,1611,JP Nagar,Casual Dining,1000.0,3,Buffet,Rated,2.5,Mid,Low,Multi-Cuisine,Medium
+Leon Grill,1,0,712,Whitefield,Bakery,3000.0,5,Cafes,Rated,3.1,Luxury,Medium,Multi-Cuisine,Low
+McDonald's,0,1,36,Marathahalli,Casual Dining,1500.0,3,Buffet,Rated,2.1,Premium,Low,Multi-Cuisine,Low
+Burger King,1,1,1778,JP Nagar,Casual Dining,600.0,5,Buffet,Rated,3.6,Mid,Medium,Multi-Cuisine,Medium
+KFC,1,0,1557,Koramangala,Quick Service Restaurant,2500.0,1,Drinks & nightlife,Rated,2.9,Luxury,Low,Single/Double,Medium
+Nandhana Palace,1,0,827,Jayanagar,Casual Dining,2500.0,2,Cafes,Rated,3.4,Luxury,Medium,Single/Double,Low
+Pizza Hut,1,0,315,Marathahalli,Bakery,600.0,5,Buffet,Rated,3.7,Mid,Medium,Multi-Cuisine,Low
+Resto_587,0,1,2740,Indiranagar,Quick Service Restaurant,400.0,4,Cafes,Rated,4.5,Budget,High,Multi-Cuisine,High
+KFC,1,0,1728,Koramangala,Casual Dining,2000.0,2,Dine-out,Rated,2.4,Premium,Low,Single/Double,Medium
+Resto_331,0,0,2920,Indiranagar,Bar,2000.0,4,Cafes,Rated,4.4,Premium,High,Multi-Cuisine,High
+Pizza Hut,1,1,1270,Jayanagar,Quick Service Restaurant,2500.0,1,Cafes,Rated,4.3,Luxury,High,Single/Double,Medium
+Empire Restaurant,0,0,1357,MG Road,Quick Service Restaurant,3000.0,3,Pubs and bars,Rated,3.4,Luxury,Medium,Multi-Cuisine,Medium
+Resto_300,0,1,811,Marathahalli,Bakery,1000.0,5,Delivery,Rated,3.4,Mid,Medium,Multi-Cuisine,Low
+Onesta,1,0,2079,Indiranagar,Bar,1200.0,3,Buffet,Rated,4.2,Premium,High,Multi-Cuisine,High
+Pizza Hut,1,0,967,JP Nagar,Casual Dining,1500.0,3,Delivery,Rated,3.3,Premium,Medium,Multi-Cuisine,Medium
+McDonald's,0,0,172,Marathahalli,Cafe,800.0,1,Cafes,Rated,2.3,Mid,Low,Single/Double,Low
+Leon Grill,0,0,1368,Marathahalli,Fine Dining,3000.0,2,Dine-out,Rated,,Luxury,,Single/Double,Medium
+Resto_481,0,1,1163,Jayanagar,Cafe,600.0,3,Delivery,Rated,2.6,Mid,Low,Multi-Cuisine,Medium
+Resto_978,1,1,669,Koramangala,Bakery,1500.0,1,Dine-out,NEW,,Premium,,Single/Double,Low
+Resto_323,0,0,2075,JP Nagar,Bar,1200.0,1,Dine-out,Rated,2.9,Premium,Low,Single/Double,High
+Resto_904,0,1,1362,JP Nagar,Pub,1500.0,2,Cafes,Rated,2.2,Premium,Low,Single/Double,Medium
+Nandhana Palace,1,1,841,JP Nagar,Cafe,400.0,3,Dine-out,Rated,2.3,Budget,Low,Multi-Cuisine,Low
+Empire Restaurant,0,1,2408,Indiranagar,Casual Dining,1500.0,5,Dine-out,Rated,2.4,Premium,Low,Multi-Cuisine,High
+Pizza Hut,1,0,1176,Jayanagar,Quick Service Restaurant,2000.0,3,Buffet,Rated,,Premium,,Multi-Cuisine,Medium
+Pizza Hut,1,1,2957,MG Road,Casual Dining,3000.0,1,Dine-out,NEW,,Luxury,,Single/Double,High
+Burger King,1,1,307,MG Road,Pub,400.0,1,Drinks & nightlife,Rated,2.8,Budget,Low,Single/Double,Low
+Resto_275,1,0,1095,MG Road,Quick Service Restaurant,600.0,4,Pubs and bars,Rated,2.8,Mid,Low,Multi-Cuisine,Medium
+KFC,1,0,578,Koramangala,Bakery,1000.0,5,Cafes,Rated,3.8,Mid,Medium,Multi-Cuisine,Low
+Resto_324,0,0,2644,Jayanagar,Bakery,1000.0,2,Buffet,Rated,4.3,Mid,High,Single/Double,High
+Resto_766,0,0,1496,MG Road,Fine Dining,600.0,1,Delivery,NEW,,Mid,,Single/Double,Medium
+KFC,0,1,1151,JP Nagar,Cafe,1000.0,1,Cafes,Rated,2.1,Mid,Low,Single/Double,Medium
+Pizza Hut,0,1,487,Jayanagar,Cafe,800.0,1,Dine-out,Rated,2.8,Mid,Low,Single/Double,Low
+Onesta,0,1,727,Koramangala,Bar,1500.0,5,Pubs and bars,Rated,4.0,Premium,Medium,Multi-Cuisine,Low
+Empire Restaurant,1,1,1546,Koramangala,Fine Dining,3000.0,4,Dine-out,Rated,4.0,Luxury,Medium,Multi-Cuisine,Medium
+McDonald's,0,0,2047,Indiranagar,Quick Service Restaurant,1200.0,3,Pubs and bars,Rated,2.5,Premium,Low,Multi-Cuisine,High
+Resto_34,1,1,83,Jayanagar,Cafe,3000.0,2,Drinks & nightlife,Rated,2.6,Luxury,Low,Single/Double,Low
+Resto_267,1,0,1022,JP Nagar,Cafe,400.0,1,Buffet,Rated,2.6,Budget,Low,Single/Double,Medium
+Pizza Hut,0,1,2414,Indiranagar,Cafe,3000.0,1,Drinks & nightlife,Rated,4.1,Luxury,High,Single/Double,High
+Resto_431,0,1,2514,Jayanagar,Bakery,800.0,4,Buffet,Rated,4.4,Mid,High,Multi-Cuisine,High
+Resto_880,0,1,1554,Marathahalli,Casual Dining,1500.0,5,Delivery,Rated,4.6,Premium,High,Multi-Cuisine,Medium
+Leon Grill,1,0,1498,Indiranagar,Bar,1200.0,4,Pubs and bars,Rated,4.3,Premium,High,Multi-Cuisine,Medium
+Empire Restaurant,0,0,50,Indiranagar,Pub,2500.0,2,Pubs and bars,Rated,2.3,Luxury,Low,Single/Double,Low
+Nandhana Palace,1,1,963,MG Road,Casual Dining,3000.0,5,Dine-out,Rated,4.0,Luxury,Medium,Multi-Cuisine,Medium
+Resto_694,1,0,213,Jayanagar,Pub,2500.0,4,Cafes,Rated,2.9,Luxury,Low,Multi-Cuisine,Low
+Resto_254,1,0,1660,Koramangala,Fine Dining,3000.0,3,Dine-out,Rated,3.5,Luxury,Medium,Multi-Cuisine,Medium
+Leon Grill,0,1,2166,Jayanagar,Fine Dining,1000.0,2,Dine-out,Rated,3.6,Mid,Medium,Single/Double,High
+Onesta,1,0,393,Jayanagar,Pub,1200.0,4,Cafes,Rated,4.4,Premium,High,Multi-Cuisine,Low
+Nandhana Palace,1,1,1749,,Quick Service Restaurant,400.0,4,Dine-out,Rated,2.8,Budget,Low,Multi-Cuisine,Medium
+Burger King,1,0,1096,Whitefield,Quick Service Restaurant,200.0,4,Drinks & nightlife,Rated,3.5,Budget,Medium,Multi-Cuisine,Medium
+Leon Grill,1,0,2594,JP Nagar,Cafe,1000.0,4,Dine-out,Rated,2.6,Mid,Low,Multi-Cuisine,High
+Burger King,0,1,1998,MG Road,Pub,400.0,5,Drinks & nightlife,Rated,4.4,Budget,High,Multi-Cuisine,High
+Nandhana Palace,1,0,2431,Indiranagar,Bakery,200.0,5,Cafes,Rated,3.0,Budget,Low,Multi-Cuisine,High
+McDonald's,1,1,1912,Jayanagar,Bar,3000.0,1,Cafes,Rated,2.9,Luxury,Low,Single/Double,High
+McDonald's,0,0,2954,HSR Layout,Quick Service Restaurant,600.0,1,Pubs and bars,Rated,2.7,Mid,Low,Single/Double,High
+Leon Grill,0,0,1098,Indiranagar,Quick Service Restaurant,1500.0,3,Pubs and bars,Rated,4.8,Premium,High,Multi-Cuisine,Medium
+Leon Grill,0,0,421,MG Road,Bar,2500.0,1,Cafes,Rated,2.4,Luxury,Low,Single/Double,Low
+Resto_954,1,0,855,JP Nagar,Cafe,800.0,5,Delivery,Rated,4.7,Mid,High,Multi-Cuisine,Low
+Nandhana Palace,1,0,1048,Jayanagar,Fine Dining,600.0,2,Delivery,Rated,2.7,Mid,Low,Single/Double,Medium
+McDonald's,1,1,1887,JP Nagar,Bar,400.0,1,Pubs and bars,Rated,4.8,Budget,High,Single/Double,High
+Resto_202,0,0,2644,Indiranagar,Cafe,2500.0,4,Delivery,Rated,3.2,Luxury,Medium,Multi-Cuisine,High
+Onesta,0,1,2133,HSR Layout,Quick Service Restaurant,200.0,5,Delivery,Rated,2.4,Budget,Low,Multi-Cuisine,High
+Resto_88,0,1,919,Koramangala,Quick Service Restaurant,600.0,1,Pubs and bars,Rated,2.2,Mid,Low,Single/Double,Low
+Nandhana Palace,1,1,304,Jayanagar,Quick Service Restaurant,3000.0,1,Delivery,Rated,2.3,Luxury,Low,Single/Double,Low
+Leon Grill,0,0,87,Whitefield,Cafe,800.0,1,Cafes,Rated,4.1,Mid,High,Single/Double,Low
+Resto_672,1,1,2211,HSR Layout,Casual Dining,3000.0,4,Cafes,Rated,2.1,Luxury,Low,Multi-Cuisine,High
+Pizza Hut,1,1,19,Whitefield,Cafe,1000.0,4,Buffet,Rated,3.2,Mid,Medium,Multi-Cuisine,Low
+Empire Restaurant,1,0,1476,Koramangala,Bar,1500.0,2,Buffet,Rated,2.9,Premium,Low,Single/Double,Medium
+Resto_464,0,0,246,Marathahalli,Quick Service Restaurant,800.0,5,Delivery,Rated,2.5,Mid,Low,Multi-Cuisine,Low
+Resto_935,1,1,1025,HSR Layout,Casual Dining,200.0,4,Cafes,NEW,,Budget,,Multi-Cuisine,Medium
+Resto_675,0,1,620,Marathahalli,Bar,600.0,2,Delivery,Rated,2.8,Mid,Low,Single/Double,Low
+Leon Grill,0,0,2964,Marathahalli,Bakery,400.0,4,Buffet,Rated,3.4,Budget,Medium,Multi-Cuisine,High
+Resto_436,1,1,65,HSR Layout,Bar,2000.0,1,Pubs and bars,Rated,,Premium,,Single/Double,Low
+Onesta,1,0,312,Indiranagar,Pub,200.0,2,Delivery,Rated,2.0,Budget,Low,Single/Double,Low
+Onesta,1,0,1354,Jayanagar,Fine Dining,1200.0,4,Buffet,Rated,4.3,Premium,High,Multi-Cuisine,Medium
+Resto_397,1,1,815,JP Nagar,Cafe,2000.0,5,Drinks & nightlife,NEW,,Premium,,Multi-Cuisine,Low
+Nandhana Palace,0,1,557,Jayanagar,Casual Dining,800.0,4,Buffet,Rated,3.0,Mid,Low,Multi-Cuisine,Low
+Leon Grill,0,1,2855,Whitefield,Quick Service Restaurant,1500.0,2,Buffet,Rated,2.9,Premium,Low,Single/Double,High
+Resto_507,1,0,1539,HSR Layout,Fine Dining,3000.0,1,Dine-out,Rated,2.6,Luxury,Low,Single/Double,Medium
+Resto_632,1,0,575,Whitefield,Bar,1200.0,2,Cafes,NEW,,Premium,,Single/Double,Low
+Resto_374,1,0,674,Whitefield,Casual Dining,800.0,2,Cafes,Rated,2.2,Mid,Low,Single/Double,Low
+Leon Grill,0,0,1986,HSR Layout,Casual Dining,600.0,1,Dine-out,Rated,4.7,Mid,High,Single/Double,High
+KFC,1,1,584,HSR Layout,Fine Dining,1500.0,1,Dine-out,Rated,4.3,Premium,High,Single/Double,Low
+Resto_72,0,1,1757,Koramangala,Pub,1000.0,3,Dine-out,Rated,3.7,Mid,Medium,Multi-Cuisine,Medium
+Nandhana Palace,1,0,2299,JP Nagar,Pub,1000.0,2,Delivery,Rated,,Mid,,Single/Double,High
+Resto_717,0,1,1503,Koramangala,Pub,1000.0,3,Dine-out,Rated,3.4,Mid,Medium,Multi-Cuisine,Medium
+Resto_326,0,0,355,Marathahalli,Cafe,2500.0,3,Delivery,Rated,2.8,Luxury,Low,Multi-Cuisine,Low
+Leon Grill,1,1,671,Marathahalli,Quick Service Restaurant,1000.0,5,Drinks & nightlife,Rated,4.0,Mid,Medium,Multi-Cuisine,Low
+McDonald's,0,1,2735,Whitefield,Quick Service Restaurant,3000.0,3,Drinks & nightlife,Rated,3.3,Luxury,Medium,Multi-Cuisine,High
+Onesta,0,0,328,Jayanagar,Casual Dining,600.0,3,Delivery,Rated,2.1,Mid,Low,Multi-Cuisine,Low
+Burger King,0,1,2402,Koramangala,Cafe,2500.0,5,Pubs and bars,Rated,3.9,Luxury,Medium,Multi-Cuisine,High
+Resto_274,0,0,1173,Marathahalli,Fine Dining,1500.0,2,Delivery,Rated,3.1,Premium,Medium,Single/Double,Medium
+McDonald's,0,1,2607,Marathahalli,Casual Dining,800.0,2,Dine-out,Rated,4.7,Mid,High,Single/Double,High
+Leon Grill,0,0,1517,Indiranagar,Quick Service Restaurant,1500.0,2,Dine-out,Rated,3.0,Premium,Low,Single/Double,Medium
+Burger King,0,1,200,Koramangala,Fine Dining,1200.0,3,Buffet,Rated,,Premium,,Multi-Cuisine,Low
+Onesta,1,0,1674,JP Nagar,Fine Dining,2500.0,5,Pubs and bars,Rated,2.8,Luxury,Low,Multi-Cuisine,Medium
+Burger King,0,1,1596,MG Road,Cafe,2500.0,3,Pubs and bars,Rated,4.1,Luxury,High,Multi-Cuisine,Medium
+Burger King,1,0,1383,Koramangala,Casual Dining,200.0,1,Drinks & nightlife,Rated,4.0,Budget,Medium,Single/Double,Medium
+Resto_661,0,1,1334,JP Nagar,Bar,200.0,4,Cafes,Rated,2.7,Budget,Low,Multi-Cuisine,Medium
+KFC,0,0,432,JP Nagar,Pub,2000.0,5,Dine-out,Rated,3.1,Premium,Medium,Multi-Cuisine,Low
+Resto_613,0,1,1063,Koramangala,Casual Dining,400.0,1,Pubs and bars,Rated,4.5,Budget,High,Single/Double,Medium
+Empire Restaurant,1,1,256,Indiranagar,Bar,400.0,5,Buffet,Rated,4.0,Budget,Medium,Multi-Cuisine,Low
+Onesta,1,0,715,Marathahalli,Casual Dining,800.0,5,Drinks & nightlife,Rated,4.0,Mid,Medium,Multi-Cuisine,Low
+KFC,1,1,2846,Whitefield,Cafe,1000.0,4,Delivery,Rated,4.7,Mid,High,Multi-Cuisine,High
+Burger King,0,0,2291,Koramangala,Pub,2500.0,2,Dine-out,Rated,2.4,Luxury,Low,Single/Double,High
+Resto_595,0,0,406,Indiranagar,Bar,200.0,1,Cafes,Rated,4.7,Budget,High,Single/Double,Low
+Leon Grill,0,1,2492,HSR Layout,Fine Dining,2500.0,5,Buffet,Rated,2.1,Luxury,Low,Multi-Cuisine,High
+Resto_839,0,0,366,HSR Layout,Bakery,1000.0,2,Pubs and bars,Rated,3.6,Mid,Medium,Single/Double,Low
+Nandhana Palace,1,0,689,Indiranagar,Fine Dining,600.0,1,Pubs and bars,Rated,4.2,Mid,High,Single/Double,Low
+Resto_611,0,1,1232,Whitefield,Quick Service Restaurant,2000.0,3,Pubs and bars,Rated,3.2,Premium,Medium,Multi-Cuisine,Medium
+Leon Grill,1,0,1790,HSR Layout,Bar,3000.0,1,Delivery,NEW,,Luxury,,Single/Double,Medium
+McDonald's,0,1,1573,Indiranagar,Casual Dining,200.0,2,Pubs and bars,Rated,2.6,Budget,Low,Single/Double,Medium
+Burger King,0,0,1659,Whitefield,Pub,200.0,4,Delivery,Rated,3.7,Budget,Medium,Multi-Cuisine,Medium
+Nandhana Palace,0,0,2175,Marathahalli,Bakery,1000.0,2,Pubs and bars,NEW,,Mid,,Single/Double,High
+Nandhana Palace,0,1,2494,HSR Layout,Bar,1500.0,3,Dine-out,Rated,3.4,Premium,Medium,Multi-Cuisine,High
+Leon Grill,1,0,290,Indiranagar,Cafe,200.0,5,Dine-out,Rated,3.1,Budget,Medium,Multi-Cuisine,Low
+KFC,0,1,1948,JP Nagar,Pub,1000.0,3,Pubs and bars,Rated,3.9,Mid,Medium,Multi-Cuisine,High
+Pizza Hut,1,0,2564,HSR Layout,Pub,1000.0,3,Dine-out,Rated,2.2,Mid,Low,Multi-Cuisine,High
+Resto_392,1,1,2374,JP Nagar,Quick Service Restaurant,2500.0,2,Buffet,Rated,4.7,Luxury,High,Single/Double,High
+KFC,1,1,1724,JP Nagar,Casual Dining,1000.0,2,Pubs and bars,Rated,2.4,Mid,Low,Single/Double,Medium
+Burger King,1,0,1790,Jayanagar,Bakery,1200.0,1,Delivery,Rated,2.1,Premium,Low,Single/Double,Medium
+Onesta,1,0,2515,Marathahalli,Pub,600.0,3,Delivery,Rated,3.2,Mid,Medium,Multi-Cuisine,High
+Nandhana Palace,0,1,1396,JP Nagar,Bar,2000.0,1,Pubs and bars,Rated,3.3,Premium,Medium,Single/Double,Medium
+Burger King,1,0,1624,Marathahalli,Quick Service Restaurant,1500.0,5,Delivery,Rated,2.3,Premium,Low,Multi-Cuisine,Medium
+Onesta,0,1,1768,Jayanagar,Fine Dining,400.0,5,Pubs and bars,Rated,4.7,Budget,High,Multi-Cuisine,Medium
